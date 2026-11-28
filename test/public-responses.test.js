@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { DatabaseSync } from 'node:sqlite';
+import {readFileSync} from 'node:fs';
 import worker from '../src/index.js';
 
 function makeEnv({ seed = true, extraResponses = 0, specialAnswers = [] } = {}) {
@@ -61,12 +62,15 @@ function makeEnv({ seed = true, extraResponses = 0, specialAnswers = [] } = {}) 
   for (let index = 0; index < specialAnswers.length; index++) {
     insert.run(`special-${index}`, specialAnswers[index]);
   }
+  db.exec(readFileSync(new URL('../db/migrations/0019_written_answer_releases.sql',import.meta.url),'utf8'));
+  db.exec("INSERT INTO written_answer_releases SELECT 'collective',100,MAX(id),'2026-11-01' FROM responses HAVING MAX(id)>0");
   const DB = {
     prepare(sql) {
       let values = [];
       return {
         bind(...args) { values = args; return this; },
         first() { return db.prepare(sql).get(...values); },
+        run() { return db.prepare(sql).run(...values); },
         all() { return { results: db.prepare(sql).all(...values) }; }
       };
     }

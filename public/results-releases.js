@@ -1,4 +1,21 @@
 (()=>{
+const writtenStatusWords = {
+ en: ['For now, only the author’s written answer is available.', 'Written answers released through the {n} milestone.'],
+ ru: ['Пока доступен только письменный ответ автора.', 'Письменные ответы открыты до порога {n} включительно.'],
+ es: ['Por ahora solo está disponible la respuesta escrita del autor.', 'Respuestas escritas publicadas hasta el umbral de {n}.'],
+ pt: ['Por enquanto, só está disponível a resposta escrita do autor.', 'Respostas escritas publicadas até ao marco de {n}.'],
+ zh: ['目前仅可查看发起人的文字回答。', '文字回答已公布至 {n} 份这一里程碑。'],
+ de: ['Derzeit ist nur die schriftliche Antwort des Autors verfügbar.', 'Schriftliche Antworten bis zum Schwellenwert von {n} veröffentlicht.'],
+ ja: ['現在閲覧できる記述回答は発案者の回答のみです。', '記述回答は {n} 件の基準まで公開済みです。'],
+ fr: ['Pour le moment, seule la réponse écrite de l’auteur est accessible.', 'Réponses écrites publiées jusqu’au seuil de {n}.'],
+ ar: ['المتاح حاليًا هو إجابة صاحب المشروع المكتوبة فقط.', 'نُشرت الإجابات المكتوبة حتى حد {n}.'],
+};
+window.writtenReleaseMessage = (lang, threshold) => {
+ if(!Number.isSafeInteger(threshold) || threshold<0)return '';
+ const words=writtenStatusWords[lang]||writtenStatusWords.en;
+ return threshold ? words[1].replace('{n}',threshold.toLocaleString(lang)) : words[0];
+};
+
 const milestoneNoticeWords = {
   "en": [
     "When are results published?",
@@ -79,15 +96,24 @@ window.renderResultsReleaseNotice=function(section,stream,data){
  const scale=node('p',[100,200,500,1000,2000,5000,10000].map(f).join(' → ')+' → …');scale.dir='ltr';
  const progress=node('p',w[2]+': '+f(live)+' · '+w[3]+': '+f(next)+' · '+w[4]+': '+f(Math.max(0,next-live)));progress.setAttribute('role','status');
  panel.replaceChildren(node('strong',w[0]),node('p',w[1]),scale,progress);
+ const writtenStatus=window.writtenReleaseMessage(lang,data.writtenThreshold);
+ if(writtenStatus)panel.append(node('p',writtenStatus));
  if(Array.isArray(data.releases)){
    panel.append(node('strong',d[0]));
    if(!data.releases.length)panel.append(node('p',d[1]));
    else{const list=document.createElement('ul');for(const r of data.releases){if(!Number.isSafeInteger(r.threshold)||r.threshold<100)continue;const item=document.createElement('li');const link=node('a','CSV · '+f(r.threshold)+' · '+new Date(r.publishedAt).toLocaleDateString(lang));link.href='/api/results/export?stream='+stream+'&threshold='+r.threshold;link.setAttribute('download','');item.append(link);
+   list.append(item);}panel.append(list,node('p',d[3]));}
+   const support=node('a',d[2]);support.href='/support.html';panel.append(support);
+ }
+ if(data.writtenReleases?.length){
+   const list=document.createElement('ul');
+   for(const r of data.writtenReleases){
+   const item=node('li',f(r.threshold)+' · ');
    if(Number.isSafeInteger(r.firstAnswerPart)&&Number.isSafeInteger(r.lastAnswerPart)&&r.firstAnswerPart>=1&&r.lastAnswerPart>=r.firstAnswerPart){
      const a=answerWords[lang]||answerWords.en;const area=document.createElement('div');const answers=node('a',a[0]);answers.setAttribute('download','');const label=node('label',a[1]+' ');const part=document.createElement('input');part.type='number';part.min=String(r.firstAnswerPart);part.max=String(r.lastAnswerPart);part.step='1';part.value=part.min;part.style.width='7em';const update=()=>{const n=Number(part.value);if(Number.isSafeInteger(n)&&n>=r.firstAnswerPart&&n<=r.lastAnswerPart)answers.href='/api/results/export?kind=answers&stream='+stream+'&threshold='+r.threshold+'&part='+n;else answers.removeAttribute('href');};part.addEventListener('input',update);label.append(part);area.append(answers,document.createTextNode(' · '),label,document.createTextNode(' / '+f(r.lastAnswerPart)));update();item.append(area,node('p',a[2]));
    }
-   list.append(item);}panel.append(list,node('p',d[3]));}
-   const support=node('a',d[2]);support.href='/support.html';panel.append(support);
+   list.append(item);}
+   panel.append(list);
  }
  panel.hidden=false;
 };

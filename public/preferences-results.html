@@ -740,7 +740,8 @@
       const filtered = Boolean(search.value.trim() || question.value);
       status.textContent = total ? messages.shown(range, format.format(total)) :
         filtered ? (noMatches[(document.documentElement.lang || 'en').split('-')[0]] || noMatches.en) : messages.noAnswers;
-      status.hidden = section.dataset.resultsView === 'overview' && total === 0;
+      if (!data.writtenThreshold) status.textContent = window.writtenReleaseMessage(document.documentElement.lang || 'en', 0);
+      status.hidden = section.dataset.resultsView === 'overview' && total === 0 && Boolean(data.writtenThreshold);
       const more=section.querySelector('#hypothetical-load-more');
       if(more) more.hidden=offset>=total;
       const previous=section.querySelector('#hypothetical-load-previous');

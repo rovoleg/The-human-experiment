@@ -544,7 +544,7 @@
       if(more) more.hidden=offset>=total;
       const previous=section.querySelector('#hypothetical-previous');
       if(previous) previous.hidden=currentStart===0;
-      if(!total && empty) empty.hidden=false;
+      if (!total && !data.writtenThreshold) status.textContent = window.writtenReleaseMessage(document.documentElement.lang || 'en', 0);
     } catch {
       if (thisRequest === requestId && !rankingUnavailable()) status.textContent=apiUi().error;
     } finally {

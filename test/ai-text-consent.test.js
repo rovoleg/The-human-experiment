@@ -67,6 +67,11 @@ for(const personal of [false,true]){
     const stats=await worker.fetch(new Request('https://example.test/api/'+(personal?'preferences/stats':'results')),env);
     const data=await stats.json();
     assert.equal(personal?data.stats.total:data.total,4); // Three participants and the author.
+    assert.equal((await analyze()).status,409);
+    const filler=personal?
+      "INSERT INTO hypothetical_preferences (language,answers_json,comment,delete_token_hash,created_at,aggregate_consent,public_consent) VALUES ('en','{\"scope\":\"none\",\"motivation\":[]}','Synthetic filler text',?,'2026-11-01',1,1)":
+      "INSERT INTO responses (language,free_answer,q2,q3,q4,created_at,is_public) VALUES ('en','Synthetic filler text',1,1,1,'2026-11-01',1)";
+    for(let i=0;i<96;i++)db.prepare(filler).run(...(personal?['filler-'+i]:[]));
     const result=await analyze();
     assert.equal(result.status,200);
     assert.equal((await result.json()).analyzedResponses,1);
@@ -80,6 +85,8 @@ for(const personal of [false,true]){
       assert.equal((await analyze()).status,409);
       assert.equal(prompts.length,2);
       assert.equal((await submit('Replacement written response.',true)).status,200);
+      assert.equal((await analyze()).status,409);
+      for(let i=96;i<196;i++)db.prepare(filler).run('filler-'+i);
       assert.equal((await analyze()).status,200);
       assert.match(prompts[2],/Replacement written response/);
       assert.doesNotMatch(prompts[2],/Synthetic summary 1|Included written response/);

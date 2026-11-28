@@ -429,9 +429,9 @@ test('hypothetical preferences requires explicit independent consent choices and
 
 test('personal preference reads and AI analysis enforce separate publication and aggregate consent', () => {
   const source = readFileSync(new URL('../src/index.js', import.meta.url), 'utf8');
-  assert.match(source, /FROM hypothetical_preferences WHERE public_consent=1 ORDER BY created_at/);
+  assert.match(source, /FROM hypothetical_preferences WHERE .*writtenEligibility.* AND id<=\?/);
   assert.match(source, /SELECT answers_json,language FROM hypothetical_preferences WHERE aggregate_consent=1/);
-  assert.match(source, /FROM hypothetical_preferences WHERE ai_text_consent=1 AND public_consent=1/);
+  assert.match(source, /WHERE ai_text_consent=1 AND .*writtenEligibility.* AND id<=\?/);
   assert.match(source, /body\.publicConsent!==true/);
   assert.match(source, /const questionKeys=\['scope','motivation','comment'\]/);
   assert.match(source, /questions:\{scope:\{\},motivation:\{\}\}/);
@@ -465,12 +465,12 @@ test('publication and aggregate consent select independent sets of personal answ
   for (const [id, publication, aggregate] of [[1,1,0],[2,0,1],[3,1,1],[4,0,0]]) {
     insert.run(id, 'en', JSON.stringify({scope:'none',motivation:[]}), `answer-${id}`, '2026-10-01', publication, aggregate);
   }
-  const env = {DB:{prepare(sql){return {all(){return {results:db.prepare(sql).all()};}};}}};
+  const env = {DB:{prepare(sql){return {first(){return db.prepare(sql).get();},all(){return {results:db.prepare(sql).all()};}};}}};
   try {
     const response = await worker.fetch(new Request('https://example.test/api/preferences/public'), env);
     assert.equal(response.status, 200);
     const publicAnswers = await response.json();
-    assert.deepEqual(publicAnswers.answers.map(item => item.id).sort(), [1,3]);
+    assert.deepEqual(publicAnswers.answers, []);
     const statsResponse = await worker.fetch(new Request('https://example.test/api/preferences/stats'), env);
     assert.equal(statsResponse.status, 200);
     const {stats} = await statsResponse.json();

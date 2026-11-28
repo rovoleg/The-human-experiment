@@ -32,7 +32,7 @@ const translations = {
     "submit": "Submit my answer",
     "results-eyebrow": "SURVEY RESULTS",
     "results-title": "How did people respond in the decision-maker role?",
-    "results-copy": "Written responses are public. Aggregate statistics first appear at 100 valid responses, counting the project author’s example.",
+    "results-copy": "The author’s answer is available from the start. Participants’ written answers are released in batches at 100, 200, 500 and subsequent milestones. The first statistics appear at 100 valid responses.",
     "view-results": "View results",
     "privacy-link": "Privacy",
     "goal-link": "Goal of the experiment",
@@ -99,7 +99,7 @@ const translations = {
     "submit": "Опубликовать мой ответ",
     "results-eyebrow": "РЕЗУЛЬТАТЫ ОПРОСА",
     "results-title": "Вот что люди сделали бы с этой властью",
-    "results-copy": "Письменные ответы открыты. Первый статистический срез появится, когда к примеру автора добавятся 99 ответов участников.",
+    "results-copy": "Ответ автора доступен сразу. Письменные ответы участников открываются порциями при 100, 200, 500 и следующих порогах. Первый статистический срез выходит при 100 действительных ответах.",
     "view-results": "Посмотреть результаты",
     "privacy-link": "Конфиденциальность",
     "goal-link": "Цель эксперимента",
@@ -174,7 +174,7 @@ const translations = {
     "submit": "Enviar mi respuesta",
     "results-eyebrow": "RESULTADOS DE LA ENCUESTA",
     "results-title": "¿Qué propusieron quienes imaginaron decidir por otra persona?",
-    "results-copy": "Las respuestas escritas son públicas. Las estadísticas agregadas aparecen al llegar a 100 respuestas válidas, incluido el ejemplo del autor del proyecto.",
+    "results-copy": "La respuesta del autor está disponible desde el inicio. Las respuestas escritas se publican por tandas al llegar a 100, 200, 500 y los siguientes umbrales. Las primeras estadísticas aparecen con 100 respuestas válidas.",
     "view-results": "Ver resultados",
     "privacy-link": "Privacidad",
     "goal-link": "Objetivo del experimento",
@@ -243,7 +243,7 @@ const translations = {
     "submit": "Enviar minha resposta",
     "results-eyebrow": "RESULTADOS DA PESQUISA",
     "results-title": "O que propuseram as pessoas no papel de quem decide?",
-    "results-copy": "As respostas escritas são públicas. As estatísticas agregadas aparecem ao atingir 100 respostas válidas, incluindo o exemplo do autor do projeto.",
+    "results-copy": "A resposta do autor está disponível desde o início. As respostas escritas são publicadas em grupos ao chegar a 100, 200, 500 e aos marcos seguintes. As primeiras estatísticas aparecem com 100 respostas válidas.",
     "view-results": "Ver resultados",
     "privacy-link": "Privacidade",
     "goal-link": "Objetivo do experimento",
@@ -312,7 +312,7 @@ const translations = {
     "submit": "提交回答",
     "results-eyebrow": "问卷结果",
     "results-title": "扮演决策者的参与者给出了哪些回答？",
-    "results-copy": "文字回答会公开。累计达到100份有效回答时首次公布汇总统计，其中包括项目发起人的示例。",
+    "results-copy": "发起人的回答从一开始就可查看。参与者的文字回答在达到100、200、500及后续里程碑时分批公开。达到100份有效回答时首次公布统计。",
     "view-results": "查看结果",
     "privacy-link": "隐私",
     "goal-link": "实验目标",
@@ -381,7 +381,7 @@ const translations = {
     "submit": "Antwort senden",
     "results-eyebrow": "UMFRAGEERGEBNISSE",
     "results-title": "Was schlugen die Teilnehmenden in der Rolle der Entscheidenden vor?",
-    "results-copy": "Freitextantworten sind öffentlich. Die erste Gesamtstatistik erscheint bei 100 gültigen Antworten. Das Beispiel des Projektautors zählt mit.",
+    "results-copy": "Die Antwort des Autors ist von Anfang an verfügbar. Schriftliche Antworten der Teilnehmenden werden bei 100, 200, 500 und weiteren Schwellenwerten in Gruppen veröffentlicht. Die erste Statistik erscheint bei 100 gültigen Antworten.",
     "view-results": "Ergebnisse ansehen",
     "privacy-link": "Datenschutz",
     "goal-link": "Ziel des Experiments",
@@ -450,7 +450,7 @@ const translations = {
     "submit": "回答を送信",
     "results-eyebrow": "アンケート結果",
     "results-title": "決める側に立った参加者は何を提案したのでしょうか？",
-    "results-copy": "記述回答は公開されます。有効な回答が100件に達すると、集計結果が初めて公開されます。発案者の記入例も件数に含まれます。",
+    "results-copy": "発案者の回答は最初から閲覧できます。参加者の記述回答は100件、200件、500件と、それ以降の基準に達するたびにまとめて公開されます。統計は有効な回答が100件に達すると初めて公開されます。",
     "view-results": "結果を見る",
     "privacy-link": "プライバシー",
     "goal-link": "実験の目的",
@@ -519,7 +519,7 @@ const translations = {
     "submit": "Envoyer ma réponse",
     "results-eyebrow": "RÉSULTATS DU QUESTIONNAIRE",
     "results-title": "Qu’ont proposé les personnes qui se sont imaginées dans le rôle de décision ?",
-    "results-copy": "Les réponses écrites sont publiques. Les statistiques agrégées paraissent à partir de 100 réponses valides, dont l’exemple de l’auteur du projet.",
+    "results-copy": "La réponse de l’auteur est accessible dès le début. Les réponses écrites des participants sont publiées par lots aux seuils de 100, 200, 500, puis aux seuils suivants. Les premières statistiques paraissent à 100 réponses valides.",
     "view-results": "Voir les résultats",
     "privacy-link": "Confidentialité",
     "goal-link": "Objectif de l’expérience",
@@ -588,7 +588,7 @@ const translations = {
     "submit": "إرسال إجابتي",
     "results-eyebrow": "نتائج الاستبيان",
     "results-title": "ماذا اقترح المشاركون في دور متّخذ القرار؟",
-    "results-copy": "الإجابات المكتوبة علنية. تظهر الإحصاءات المجمّعة لأول مرة عند بلوغ 100 إجابة صالحة، بما فيها مثال صاحب المشروع.",
+    "results-copy": "إجابة صاحب المشروع متاحة منذ البداية. تُنشر إجابات المشاركين المكتوبة على دفعات عند بلوغ 100 و200 و500 إجابة والحدود التالية. تظهر الإحصاءات الأولى عند بلوغ 100 إجابة صالحة.",
     "view-results": "عرض النتائج",
     "privacy-link": "الخصوصية",
     "goal-link": "هدف التجربة",
@@ -659,6 +659,23 @@ const turnstileWidget = document.querySelector('#turnstile-widget');
 const setupWarning = document.querySelector('#setup-warning');
 const LANGS = Object.keys(translations);
 let activeLanguage = 'en';
+let writtenThreshold;
+const writtenStatus = document.querySelector('#home-written-status');
+function showWrittenStatus() {
+  if (!writtenStatus) return;
+  const message = window.writtenReleaseMessage?.(activeLanguage, writtenThreshold) || '';
+  writtenStatus.textContent = message;
+  writtenStatus.hidden = !message;
+}
+async function refreshWrittenStatus() {
+  try {
+    const response = await fetch('/api/public-responses?limit=1');
+    if (!response.ok) return;
+    writtenThreshold = (await response.json()).writtenThreshold;
+    showWrittenStatus();
+  } catch {}
+}
+if (writtenStatus) refreshWrittenStatus();
 if (!turnstileWidget.dataset.sitekey || turnstileWidget.dataset.sitekey.includes('REPLACE_WITH')) {
   setupWarning.hidden = false;
   submitButton.disabled = true;
@@ -713,6 +730,7 @@ function renderLanguage(lang) {
   renderOptions('gender-options',t.genderOptions,'gender',true);
   if(charCount) charCount.textContent=`${answer.value.length} / 10000`;
   languageSelect.value=activeLanguage;
+  showWrittenStatus();
   document.querySelectorAll('[data-i18n-share]').forEach(el => { el.textContent = t['share-button'] || translations.en['share-button']; });
   try { localStorage.setItem('human-experiment-language',activeLanguage); } catch {}
 }
@@ -805,6 +823,7 @@ form.addEventListener('submit',async event=>{
     if(!response.ok||!result.ok) { if(result.error==='already_submitted'){status.textContent=t['already-submitted'];status.className='form-status error';throw new Error('already_submitted');} throw new Error(result.error||'submit_failed'); }
     status.textContent=t.success;status.className='form-status success';if(postSubmitShare)postSubmitShare.hidden=false;const supportPanel=document.querySelector('#post-submit-support');if(supportPanel)supportPanel.hidden=false;form.reset();syncFeedbackEmailField();for(const name of ['q2','q3','q4']){const root=document.getElementById(name+'-options');const wrap=root.querySelector('.other-answer-wrap');const input=root.querySelector('.other-answer-input');wrap.hidden=true;input.required=false;}turnstileToken='';
     if(window.turnstile) window.turnstile.reset(); charCount.textContent='0 / 10000';
+    refreshWrittenStatus();
   }catch(error){if(error.message==='already_submitted'){turnstileToken='';if(window.turnstile)window.turnstile.reset();return;}status.textContent=error instanceof TypeError?t.network:t.failure;status.className='form-status error';turnstileToken='';if(window.turnstile)window.turnstile.reset();}
   finally{submitButton.disabled=turnstileWidget.dataset.sitekey.includes('REPLACE_WITH');submitButton.textContent=t.submit;}
 });
