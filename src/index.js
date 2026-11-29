@@ -55,7 +55,7 @@ export function parseOtherAnswers(body){
 async function submit(request,env){
   if(!env.DB||!env.TURNSTILE_SECRET_KEY||!env.RATE_LIMIT_SALT)return json({ok:false,error:'not_configured'},503);
   const parsed=await readJsonLimited(request,70000);if(parsed.error)return json({ok:false,error:parsed.error},parsed.error==='too_large'?413:400);const body=parsed.body;
-  if(!body||!['en','ru','es','pt','zh','de','ja','fr','ar'].includes(body.language)||(!validText(body.freeAnswer,10000)||body.freeAnswer.trim().length<20)||!validChoice(body.q2,OPTIONS.q2.en.length)||!validChoice(body.q3,OPTIONS.q3.en.length)||!validChoice(body.q4,OPTIONS.q4.en.length))return json({ok:false,error:'invalid_response'},400);
+  if(!body||!['en','ru','es','pt','zh','de','ja','fr','ar','hi','id','bn','ur'].includes(body.language)||(!validText(body.freeAnswer,10000)||body.freeAnswer.trim().length<20)||!validChoice(body.q2,OPTIONS.q2.en.length)||!validChoice(body.q3,OPTIONS.q3.en.length)||!validChoice(body.q4,OPTIONS.q4.en.length))return json({ok:false,error:'invalid_response'},400);
   const otherAnswers=parseOtherAnswers(body);
   if(body.aiTextConsent!==undefined && typeof body.aiTextConsent!=='boolean')return json({ok:false,error:'invalid_response'},400);
   if(!otherAnswers)return json({ok:false,error:'invalid_other_answer'},400);
@@ -401,7 +401,7 @@ async function submitPreferences(request,env){
   const parsed=await readJsonLimited(request,70000);
   if(parsed.error)return json({ok:false,error:parsed.error},parsed.error==='too_large'?413:400);
   const body=parsed.body;
-  const languages=['en','ru','es','pt','zh','de','ja','fr','ar'];
+  const languages=['en','ru','es','pt','zh','de','ja','fr','ar','hi','id','bn','ur'];
   const scopeOptions=['none','preapproved','veto','trust_conditions','unlimited','other'];
   const motivationOptions=['desires','reality','hope','similarity','understanding','contribute','curiosity','other','none'];
   const answers=body?.answers;
@@ -565,6 +565,10 @@ async function aiAnalysis(request,env){
 }
 
 const shareHeadlines = {
+  hi: 'आपको दूसरे व्यक्ति पर पूरा अधिकार है। आप सीमा कहाँ तय करेंगे?',
+  id: 'Anda memiliki kuasa penuh atas orang lain. Di mana Anda menarik batas?',
+  bn: 'অন্য একজন মানুষের ওপর আপনার সম্পূর্ণ ক্ষমতা আছে। কোথায় সীমা টানবেন?',
+  ur: 'آپ کو دوسرے شخص پر مکمل اختیار ہے۔ آپ حد کہاں مقرر کریں گے؟',
   en: 'You have complete power over another person. Where do you draw the line?',
   ru: 'У вас полная власть над другим человеком. Где вы остановитесь?',
   es: 'Tienes poder absoluto sobre otra persona. ¿Dónde pondrías el límite?',
@@ -579,16 +583,17 @@ const shareHeadlines = {
 export default {
   async fetch(request,env){
     const url=new URL(request.url);
-    const shareMatch = url.pathname.match(/^\/share\/(en|ru|es|pt|fr|de|zh|ja|ar)$/);
+    const shareMatch = url.pathname.match(/^\/share\/(en|ru|es|pt|fr|de|zh|ja|ar|hi|id|bn|ur)$/);
     if (shareMatch && (request.method === 'GET' || request.method === 'HEAD')) {
       const language = shareMatch[1];
       const homepageUrl = new URL('/', url.origin);
       const response = await env.ASSETS.fetch(new Request(homepageUrl, {method: 'GET'}));
       if (!response.ok) return response;
       const title = shareHeadlines[language];
-      const image = new URL(`/share-images/${language}.png`, url.origin).href;
-      const metadata = `<meta property="og:type" content="website"><meta property="og:title" content="${title}"><meta property="og:description" content="THE HUMAN EXPERIMENT"><meta property="og:url" content="${url.origin}${url.pathname}"><meta property="og:image" content="${image}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${title}"><meta name="twitter:description" content="THE HUMAN EXPERIMENT"><meta name="twitter:image" content="${image}"><link rel="canonical" href="${homepageUrl.href}">`;
-      const html = (await response.text()).replace(/<!-- social-preview-start -->[\s\S]*?<!-- social-preview-end -->/, metadata);
+      const image = new URL(['hi','id','bn','ur'].includes(language) ? '/logo-human-crowd.png' : `/share-images/${language}.png`, url.origin).href;
+      const imageDimensions = ['hi','id','bn','ur'].includes(language) ? '' : '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">';
+      const metadata = `<meta property="og:type" content="website"><meta property="og:title" content="${title}"><meta property="og:description" content="THE HUMAN EXPERIMENT"><meta property="og:url" content="${url.origin}${url.pathname}"><meta property="og:image" content="${image}">${imageDimensions}<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${title}"><meta name="twitter:description" content="THE HUMAN EXPERIMENT"><meta name="twitter:image" content="${image}"><link rel="canonical" href="${homepageUrl.href}">`;
+      const html = (await response.text()).replace(/<!-- social-preview-start -->[\s\S]*?<!-- social-preview-end -->/, metadata).replace(/<html\b[^>]*>/i, `<html lang="${language}" dir="${['ar','ur'].includes(language)?'rtl':'ltr'}">`);
       const headers = new Headers(response.headers);
       headers.delete('content-length');
       headers.delete('etag');

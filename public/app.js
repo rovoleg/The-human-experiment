@@ -619,6 +619,282 @@ const translations = {
     "author-confirm": "أؤكد أن هذه الإجابة تعبّر عن رأيي الشخصي وأفهم أنها ستُنشر علنًا. يمكنني مناقشة أشخاص آخرين أو تخيّل ما قد يرغبون فيه، لكنني لن أقدّم تخميناتي بشأن رغباتهم على أنها آراء مؤكدة منهم.",
     "author-required": "يرجى تأكيد أن إجابتك تعبّر عن رأيك الشخصي.",
     "privacy": "ستظهر إجابتك المكتوبة في صفحة النتائج العامة.",
+  },
+  "id": {
+    "eyebrow": "EKSPERIMEN PIKIRAN INTERNASIONAL",
+    "title": "“Mulai hari ini, kalian menentukan apa yang terjadi pada saya.”",
+    "goal-cta-copy": "Ini lebih dari sekadar survei. Temukan tujuan jangka panjang eksperimen ini.",
+    "goal-cta-link": "Jelajahi tujuan jangka panjang",
+    "intro1": "Seseorang secara sukarela menyerahkan kuasa penuh atas nasibnya kepada umat manusia. Di mana ia bangun besok, seperti apa rupanya setahun lagi, menjadi siapa ia sepuluh tahun lagi — siapa pun dapat bersuara. Termasuk Anda.",
+    "participate": "Ikut serta",
+    "intro2": "Bayangkan apa pun yang disepakati orang dapat terjadi. Anda dapat mengubah tubuhnya. Kepribadiannya. Bahkan keinginannya. Seberapa jauh usulan Anda melangkah, terserah Anda.",
+    "prompt": "Bayangkan Anda dapat mengusulkan keputusan tentang kehidupan sukarelawan kepada umat manusia. Bagaimana Anda menggunakan kesempatan itu?",
+    "start-survey": "Usulkan keputusan untuk orang lain",
+    "decision-role-title": "Tentukan nasib orang lain",
+    "preferences-preview": "Jawaban Anda hanya dapat disimpan dan dipublikasikan dengan persetujuan Anda.",
+    "preferences-title": "Bayangkan menjadi sukarelawan",
+    "preferences-copy": "Bayangkan Anda secara sukarela mempercayakan nasib sendiri kepada umat manusia. Keputusan apa yang Anda ingin orang lain ambil?",
+    "preferences-link": "Tempatkan diri Anda di posisinya",
+    "q1": "Dalam skenario ini, umat manusia memiliki kuasa penuh atas nasib satu orang. Apa usulan Anda?",
+    "q1help": "Jawaban apa pun mungkin dalam skenario ini. Anda dapat membayangkan sesuatu yang belum terpikirkan, membiarkan semuanya seperti semula, atau mempertanyakan eksperimennya sendiri. Tuliskan apa yang terlintas.",
+    "answer-label": "Jawaban Anda (minimal 20 karakter)",
+    "answer-placeholder": "Saya akan…",
+    "private-note-title": "Sebelum menjawab",
+    "private-note": "Jawaban Anda akan bersifat publik. Pilihan otomatis masuk ke statistik. Jangan sertakan nama, informasi kontak, atau rincian yang dapat mengidentifikasi orang nyata. Siapa pun dapat mengunduh, menyalin, dan menganalisis jawaban publik Anda secara mandiri. Salinan yang telah diperoleh pihak lain tidak dapat ditarik kembali. Proyek menggunakan AI untuk menganalisis jawaban tertulis yang dikirim.",
+    "single-choice": "Pilih satu jawaban.",
+    "other-placeholder": "Jelaskan jawaban Anda…",
+    "other-help": "Jawaban Anda sendiri (maksimal 500 karakter)",
+    "q2": "Jika Anda dapat mengubah sesuatu pada orang ini, apa, jika ada, yang akan Anda ubah terlebih dahulu?",
+    "q3": "Jika keinginan orang itu bertentangan dengan keinginan Anda, bagaimana tanggapan Anda?",
+    "q4": "Menurut Anda, apa yang akan dipilih kebanyakan orang dalam skenario ini?",
+    "optional": "Pertanyaan opsional tentang Anda",
+    "gender": "Apa gender Anda?",
+    "captcha-note": "Selesaikan pemeriksaan anti-bot untuk mengirim jawaban.",
+    "submit": "Kirim jawaban saya",
+    "results-eyebrow": "HASIL SURVEI",
+    "results-title": "Bagaimana orang menjawab dalam peran pengambil keputusan?",
+    "results-copy": "Jawaban pembuat proyek tersedia sejak awal. Jawaban tertulis peserta diterbitkan bertahap saat mencapai 100, 200, 500, dan tonggak berikutnya. Statistik pertama muncul setelah 100 jawaban valid.",
+    "view-results": "Lihat hasil",
+    "privacy-link": "Privasi",
+    "goal-link": "Tujuan eksperimen",
+    "share-button": "Bagikan eksperimen",
+    "share-copied": "Tautan disalin. Bagikan kepada orang lain!",
+    "share-failed": "Tidak dapat membagikan secara otomatis. Silakan salin alamat situs.",
+    "share-text": "Seseorang menyerahkan kuasa penuh atas nasibnya kepada umat manusia. Apa yang akan Anda lakukan dengan hidupnya? Bagaimana jika itu hidup Anda?",
+    "feedback-title": "Dapatkan kabar saat eksperimen berakhir",
+    "feedback-help": "Memberikan email bersifat opsional. Proyek berencana mengirim hasil akhir melalui email. Layanan pengiriman masih disiapkan, dan alamat Anda tetap pribadi.",
+    "feedback-opt-in-label": "Saya ingin menerima email saat eksperimen berakhir.",
+    "feedback-email-label": "Alamat email",
+    "feedback-email-placeholder": "anda@example.com",
+    "feedback-email-note": "Disimpan terpisah dari jawaban publik Anda dan hanya digunakan untuk kabar hasil serta email penutupan eksperimen.",
+    "already-submitted": "Browser ini sudah mengirim jawaban untuk eksperimen ini. Jawaban tidak dapat diubah atau dikirim ulang dari ID peserta yang sama.",
+    "author-title": "Sebelum mengirim",
+    "author-help": "Jawaban harus mencerminkan pandangan Anda sendiri.",
+    "author-confirm": "Saya menegaskan bahwa jawaban ini mencerminkan pendapat saya sendiri dan memahami bahwa jawaban akan dipublikasikan. Saya boleh membahas orang lain atau membayangkan keinginan mereka, tetapi tidak akan menyajikan dugaan tentang keinginan mereka sebagai pandangan yang telah mereka nyatakan.",
+    "author-required": "Tegaskan bahwa jawaban mencerminkan pendapat Anda sendiri.",
+    "privacy": "Jawaban tertulis Anda akan muncul di halaman hasil publik.",
+    "genderOptions": [
+      "Laki-laki",
+      "Perempuan",
+      "Identitas lain",
+      "Tidak ingin menjawab"
+    ],
+    "required": "Jawab ketiga pertanyaan pilihan ganda.",
+    "captchaMissing": "Selesaikan pemeriksaan anti-bot.",
+    "sending": "Mengirim…",
+    "success": "Terima kasih. Jawaban Anda telah dicatat.",
+    "failure": "Jawaban tidak dapat dikirim. Coba lagi sebentar lagi.",
+    "network": "Terjadi kesalahan jaringan. Silakan coba lagi.",
+    "intro3": "Apa yang akan Anda lakukan dengan hidupnya?",
+    "intro4": "Jika Anda berada di posisinya, keputusan apa tentang diri Anda yang akan Anda percayakan kepada orang asing?",
+    "intro5": "Ini adalah eksperimen pikiran. Dalam survei utama, orang mengajukan jawaban sendiri. Dalam pratinjau, Anda dapat mencoba peran lainnya dan melihat jawaban di browser Anda."
+  },
+  "hi": {
+    "eyebrow": "एक अंतरराष्ट्रीय विचार प्रयोग",
+    "title": "“आज से, आप तय करेंगे कि मेरे साथ क्या होगा।”",
+    "goal-cta-copy": "यह केवल सर्वेक्षण नहीं है। प्रयोग के पीछे का दीर्घकालिक उद्देश्य जानें।",
+    "goal-cta-link": "दीर्घकालिक उद्देश्य जानें",
+    "intro1": "एक व्यक्ति ने स्वेच्छा से अपना भविष्य पूरी तरह मानवता के हाथों सौंप दिया है। कल वह कहाँ जागेगा, एक साल बाद कैसा दिखेगा, दस साल बाद कौन बनेगा — इस पर हर कोई अपनी बात कह सकता है। आप भी।",
+    "participate": "भाग लें",
+    "intro2": "कल्पना करें कि जिस बात पर लोग सहमत हों वह संभव है। आप उसका शरीर बदल सकते हैं। उसका व्यक्तित्व। यहाँ तक कि उसकी इच्छाएँ भी। आपका प्रस्ताव कितनी दूर जाएगा, यह आप पर निर्भर है।",
+    "prompt": "कल्पना करें कि आप मानवता के सामने स्वयंसेवक के जीवन के बारे में कोई निर्णय प्रस्तावित कर सकते हैं। आप इस अवसर का उपयोग कैसे करेंगे?",
+    "start-survey": "किसी दूसरे के लिए निर्णय सुझाएँ",
+    "decision-role-title": "किसी दूसरे का भविष्य तय करें",
+    "preferences-preview": "आपके उत्तर केवल आपकी सहमति से सहेजे और प्रकाशित किए जा सकते हैं।",
+    "preferences-title": "खुद को स्वयंसेवक की जगह रखें",
+    "preferences-copy": "कल्पना करें कि आपने स्वेच्छा से अपना भविष्य मानवता को सौंप दिया। आप चाहेंगे कि दूसरे लोग कौन से निर्णय लें?",
+    "preferences-link": "उसकी जगह खुद को रखें",
+    "q1": "इस परिस्थिति में मानवता को एक व्यक्ति के भविष्य पर पूरा अधिकार है। आप क्या प्रस्ताव देंगे?",
+    "q1help": "इस परिस्थिति में कोई भी उत्तर संभव है। आप कुछ ऐसा सोच सकते हैं जो किसी ने न सोचा हो, सब कुछ जैसा है वैसा छोड़ सकते हैं या प्रयोग पर ही सवाल उठा सकते हैं। जो मन में आए लिखें।",
+    "answer-label": "आपका उत्तर (कम से कम 20 अक्षर)",
+    "answer-placeholder": "मैं…",
+    "private-note-title": "उत्तर देने से पहले",
+    "private-note": "आपका उत्तर सार्वजनिक होगा। चुने विकल्प अपने आप आँकड़ों में शामिल होते हैं। नाम, संपर्क जानकारी और वास्तविक लोगों की पहचान बताने वाले विवरण न लिखें। कोई भी आपका सार्वजनिक उत्तर डाउनलोड, कॉपी और स्वतंत्र रूप से विश्लेषित कर सकता है। दूसरों को मिल चुकी प्रतियाँ वापस नहीं ली जा सकतीं। परियोजना भेजे गए लिखित उत्तरों का विश्लेषण AI से करती है।",
+    "single-choice": "एक उत्तर चुनें।",
+    "other-placeholder": "कृपया अपना उत्तर स्पष्ट करें…",
+    "other-help": "आपका अपना उत्तर (अधिकतम 500 अक्षर)",
+    "q2": "यदि आप इस व्यक्ति में कुछ बदल सकते, तो सबसे पहले क्या बदलते, यदि कुछ भी?",
+    "q3": "यदि इस व्यक्ति की इच्छाएँ आपकी इच्छाओं से टकरातीं, तो आप क्या करते?",
+    "q4": "आपके अनुसार इस परिस्थिति में अधिकतर लोग क्या करना चुनेंगे?",
+    "optional": "आपके बारे में वैकल्पिक प्रश्न",
+    "gender": "आपका लिंग क्या है?",
+    "captcha-note": "उत्तर भेजने के लिए बॉट-विरोधी जाँच पूरी करें।",
+    "submit": "मेरा उत्तर भेजें",
+    "results-eyebrow": "सर्वेक्षण के परिणाम",
+    "results-title": "निर्णय लेने वाले की भूमिका में लोगों ने क्या उत्तर दिए?",
+    "results-copy": "लेखक का उत्तर शुरू से उपलब्ध है। प्रतिभागियों के लिखित उत्तर 100, 200, 500 और आगे के पड़ावों पर समूहों में प्रकाशित होते हैं। पहले आँकड़े 100 मान्य उत्तरों पर दिखाई देते हैं।",
+    "view-results": "परिणाम देखें",
+    "privacy-link": "गोपनीयता",
+    "goal-link": "प्रयोग का उद्देश्य",
+    "share-button": "प्रयोग साझा करें",
+    "share-copied": "लिंक कॉपी हो गया। दूसरों के साथ साझा करें!",
+    "share-failed": "अपने आप साझा नहीं हो सका। कृपया साइट का पता कॉपी करें।",
+    "share-text": "एक व्यक्ति ने अपना पूरा भविष्य मानवता के हाथों सौंप दिया। आप उसके जीवन के साथ क्या करेंगे? और यदि वह जीवन आपका हो?",
+    "feedback-title": "प्रयोग समाप्त होने पर सूचना पाएँ",
+    "feedback-help": "ईमेल देना वैकल्पिक है। परियोजना अंतिम परिणाम ईमेल से भेजने की योजना बना रही है। ईमेल सेवा अभी तैयार की जा रही है और आपका पता निजी रहेगा।",
+    "feedback-opt-in-label": "प्रयोग समाप्त होने पर मैं ईमेल पाना चाहता हूँ।",
+    "feedback-email-label": "ईमेल पता",
+    "feedback-email-placeholder": "you@example.com",
+    "feedback-email-note": "यह आपके सार्वजनिक उत्तर से अलग रखा जाता है और केवल प्रयोग के परिणामों की जानकारी और समाप्ति के ईमेल के लिए उपयोग होता है।",
+    "already-submitted": "इस ब्राउज़र से इस प्रयोग का उत्तर पहले भेजा जा चुका है। उसी प्रतिभागी आईडी से उत्तर बदला या दोबारा भेजा नहीं जा सकता।",
+    "author-title": "भेजने से पहले",
+    "author-help": "उत्तर में आपकी अपनी राय होनी चाहिए।",
+    "author-confirm": "मैं पुष्टि करता हूँ कि यह उत्तर मेरी अपनी राय है और समझता हूँ कि इसे सार्वजनिक किया जाएगा। मैं दूसरे लोगों पर चर्चा या उनकी इच्छाओं की कल्पना कर सकता हूँ, लेकिन उनकी इच्छाओं के बारे में अपने अनुमान को उनकी पुष्ट राय के रूप में प्रस्तुत नहीं करूँगा।",
+    "author-required": "कृपया पुष्टि करें कि उत्तर आपकी अपनी राय है।",
+    "privacy": "आपका लिखित उत्तर सार्वजनिक परिणामों के पृष्ठ पर दिखाई देगा।",
+    "genderOptions": [
+      "पुरुष",
+      "महिला",
+      "अन्य पहचान",
+      "बताना नहीं चाहता"
+    ],
+    "required": "कृपया तीनों बहुविकल्पीय प्रश्नों के उत्तर दें।",
+    "captchaMissing": "कृपया बॉट-विरोधी जाँच पूरी करें।",
+    "sending": "भेजा जा रहा है…",
+    "success": "धन्यवाद। आपका उत्तर दर्ज कर लिया गया है।",
+    "failure": "आपका उत्तर भेजा नहीं जा सका। कृपया थोड़ी देर में फिर कोशिश करें।",
+    "network": "नेटवर्क की त्रुटि हुई। कृपया फिर कोशिश करें।",
+    "intro3": "आप उसके जीवन के साथ क्या करेंगे?",
+    "intro4": "और यदि आप उसकी जगह हों, तो अपने बारे में कौन सा निर्णय अनजान लोगों को सौंपेंगे?",
+    "intro5": "यह एक विचार प्रयोग है। मुख्य सर्वेक्षण में लोग अपने उत्तर सुझाते हैं। पूर्वावलोकन में आप दूसरी भूमिका आज़मा सकते हैं और अपना उत्तर ब्राउज़र में देख सकते हैं।"
+  },
+  "bn": {
+    "eyebrow": "একটি আন্তর্জাতিক চিন্তার পরীক্ষা",
+    "title": "“আজ থেকে আপনারা ঠিক করবেন আমার কী হবে।”",
+    "goal-cta-copy": "এটি শুধু জরিপ নয়। পরীক্ষার পেছনের দীর্ঘমেয়াদি লক্ষ্য জানুন।",
+    "goal-cta-link": "দীর্ঘমেয়াদি লক্ষ্য জানুন",
+    "intro1": "একজন মানুষ স্বেচ্ছায় নিজের ভাগ্যের সম্পূর্ণ ক্ষমতা মানবজাতির হাতে তুলে দিয়েছেন। কাল কোথায় ঘুম ভাঙবে, এক বছর পর কেমন দেখাবেন, দশ বছর পর কে হবেন — সবাই মত দিতে পারেন। আপনিও।",
+    "participate": "অংশ নিন",
+    "intro2": "কল্পনা করুন, মানুষ যে বিষয়ে একমত হবে তা-ই ঘটতে পারে। আপনি তাঁর শরীর বদলাতে পারেন। ব্যক্তিত্বও। এমনকি তাঁর চাওয়াও। আপনার প্রস্তাব কত দূর যাবে, তা আপনার সিদ্ধান্ত।",
+    "prompt": "কল্পনা করুন, স্বেচ্ছাসেবকের জীবন নিয়ে মানবজাতির কাছে একটি সিদ্ধান্ত প্রস্তাব করতে পারবেন। এই সুযোগ কীভাবে ব্যবহার করবেন?",
+    "start-survey": "অন্য কারও জন্য সিদ্ধান্ত প্রস্তাব করুন",
+    "decision-role-title": "অন্য মানুষের ভাগ্য ঠিক করুন",
+    "preferences-preview": "শুধু আপনার সম্মতিতেই উত্তর সংরক্ষণ ও প্রকাশ করা যাবে।",
+    "preferences-title": "নিজেকে স্বেচ্ছাসেবক ভাবুন",
+    "preferences-copy": "কল্পনা করুন, স্বেচ্ছায় নিজের ভাগ্য মানবজাতির হাতে ছেড়ে দিয়েছেন। অন্যরা কোন সিদ্ধান্ত নিক আপনি চাইবেন?",
+    "preferences-link": "তাঁর জায়গায় নিজেকে রাখুন",
+    "q1": "এই পরিস্থিতিতে একজন মানুষের ভাগ্যের সম্পূর্ণ ক্ষমতা মানবজাতির হাতে। আপনি কী প্রস্তাব দেবেন?",
+    "q1help": "এই পরিস্থিতিতে যেকোনো উত্তর সম্ভব। আগে কেউ ভাবেনি এমন কিছু ভাবতে পারেন, সব যেমন আছে রাখতে পারেন বা পরীক্ষাটি নিয়েই প্রশ্ন তুলতে পারেন। মনে যা আসে লিখুন।",
+    "answer-label": "আপনার উত্তর (অন্তত ২০টি অক্ষর)",
+    "answer-placeholder": "আমি…",
+    "private-note-title": "উত্তর দেওয়ার আগে",
+    "private-note": "আপনার উত্তর প্রকাশ্য হবে। নির্বাচিত বিকল্প স্বয়ংক্রিয়ভাবে পরিসংখ্যানে যুক্ত হয়। নাম, যোগাযোগের তথ্য বা বাস্তব মানুষকে শনাক্ত করে এমন বিবরণ বাদ দিন। যে কেউ আপনার প্রকাশ্য উত্তর ডাউনলোড, কপি ও স্বাধীনভাবে বিশ্লেষণ করতে পারেন। অন্যদের কাছে পৌঁছে যাওয়া কপি ফেরত নেওয়া যায় না। প্রকল্প পাঠানো লিখিত উত্তর বিশ্লেষণে AI ব্যবহার করে।",
+    "single-choice": "একটি উত্তর বেছে নিন।",
+    "other-placeholder": "আপনার উত্তর বিস্তারিত লিখুন…",
+    "other-help": "আপনার নিজের উত্তর (সর্বোচ্চ ৫০০ অক্ষর)",
+    "q2": "এই মানুষটির কিছু বদলাতে পারলে প্রথমে কী বদলাতেন, যদি কিছু বদলাতেন?",
+    "q3": "তাঁর ইচ্ছা আপনার ইচ্ছার সঙ্গে সংঘাতে গেলে কী করতেন?",
+    "q4": "আপনার মতে এই পরিস্থিতিতে অধিকাংশ মানুষ কী বেছে নেবেন?",
+    "optional": "আপনার সম্পর্কে ঐচ্ছিক প্রশ্ন",
+    "gender": "আপনার লিঙ্গ কী?",
+    "captcha-note": "উত্তর পাঠাতে বট প্রতিরোধের যাচাই সম্পন্ন করুন।",
+    "submit": "আমার উত্তর পাঠান",
+    "results-eyebrow": "জরিপের ফলাফল",
+    "results-title": "সিদ্ধান্ত গ্রহণকারীর ভূমিকায় মানুষ কী উত্তর দিয়েছেন?",
+    "results-copy": "লেখকের উত্তর শুরু থেকেই দেখা যায়। অংশগ্রহণকারীদের লিখিত উত্তর ১০০, ২০০, ৫০০ ও পরবর্তী মাইলফলকে দফায় দফায় প্রকাশ করা হয়। প্রথম পরিসংখ্যান ১০০টি বৈধ উত্তরে দেখা যায়।",
+    "view-results": "ফলাফল দেখুন",
+    "privacy-link": "গোপনীয়তা",
+    "goal-link": "পরীক্ষার উদ্দেশ্য",
+    "share-button": "পরীক্ষাটি শেয়ার করুন",
+    "share-copied": "লিংক কপি হয়েছে। অন্যদের সঙ্গে শেয়ার করুন!",
+    "share-failed": "স্বয়ংক্রিয়ভাবে শেয়ার করা যায়নি। সাইটের ঠিকানা কপি করুন।",
+    "share-text": "একজন মানুষ নিজের ভাগ্যের সম্পূর্ণ ক্ষমতা মানবজাতির হাতে তুলে দিয়েছেন। আপনি তাঁর জীবন নিয়ে কী করবেন? আর সেই জীবন যদি আপনার হয়?",
+    "feedback-title": "পরীক্ষা শেষ হলে খবর পান",
+    "feedback-help": "ইমেইল দেওয়া ঐচ্ছিক। প্রকল্প চূড়ান্ত ফলাফল ইমেইলে পাঠানোর পরিকল্পনা করছে। ইমেইল সেবা এখনও প্রস্তুত হচ্ছে এবং আপনার ঠিকানা গোপন থাকবে।",
+    "feedback-opt-in-label": "পরীক্ষা শেষ হলে আমি ইমেইল পেতে চাই।",
+    "feedback-email-label": "ইমেইল ঠিকানা",
+    "feedback-email-placeholder": "you@example.com",
+    "feedback-email-note": "এটি আপনার প্রকাশ্য উত্তর থেকে আলাদা রাখা হয় এবং শুধু ফলাফলের খবর ও পরীক্ষা শেষের ইমেইলের জন্য ব্যবহার করা হয়।",
+    "already-submitted": "এই ব্রাউজার থেকে পরীক্ষার উত্তর ইতিমধ্যে পাঠানো হয়েছে। একই অংশগ্রহণকারী আইডি থেকে উত্তর বদলানো বা আবার পাঠানো যাবে না।",
+    "author-title": "পাঠানোর আগে",
+    "author-help": "উত্তরে আপনার নিজের মত থাকা উচিত।",
+    "author-confirm": "আমি নিশ্চিত করছি যে এই উত্তর আমার নিজের মত প্রকাশ করে এবং এটি প্রকাশ করা হবে তা বুঝি। আমি অন্যদের নিয়ে আলোচনা বা তাঁদের ইচ্ছা কল্পনা করতে পারি, কিন্তু তাঁদের ইচ্ছা সম্পর্কে আমার অনুমানকে তাঁদের নিশ্চিত মত হিসেবে তুলে ধরব না।",
+    "author-required": "উত্তরটি আপনার নিজের মত তা নিশ্চিত করুন।",
+    "privacy": "আপনার লিখিত উত্তর প্রকাশ্য ফলাফলের পৃষ্ঠায় দেখা যাবে।",
+    "genderOptions": [
+      "পুরুষ",
+      "নারী",
+      "অন্য পরিচয়",
+      "বলতে চাই না"
+    ],
+    "required": "তিনটি বহুনির্বাচনী প্রশ্নের উত্তর দিন।",
+    "captchaMissing": "বট প্রতিরোধের যাচাই সম্পন্ন করুন।",
+    "sending": "পাঠানো হচ্ছে…",
+    "success": "ধন্যবাদ। আপনার উত্তর নথিভুক্ত হয়েছে।",
+    "failure": "উত্তর পাঠানো যায়নি। একটু পরে আবার চেষ্টা করুন।",
+    "network": "নেটওয়ার্কে ত্রুটি হয়েছে। আবার চেষ্টা করুন।",
+    "intro3": "আপনি তাঁর জীবন নিয়ে কী করবেন?",
+    "intro4": "আর আপনি তাঁর জায়গায় থাকলে নিজের সম্পর্কে কোন সিদ্ধান্ত অপরিচিতদের হাতে ছেড়ে দেবেন?",
+    "intro5": "এটি একটি চিন্তার পরীক্ষা। মূল জরিপে মানুষ নিজেদের উত্তর প্রস্তাব করেন। পূর্বরূপে আপনি অন্য ভূমিকাটি চেষ্টা করে ব্রাউজারে নিজের উত্তর দেখতে পারেন।"
+  },
+  "ur": {
+    "eyebrow": "ایک بین الاقوامی فکری تجربہ",
+    "title": "“آج سے آپ طے کریں گے کہ میرے ساتھ کیا ہوگا۔”",
+    "goal-cta-copy": "یہ صرف سروے نہیں۔ تجربے کے پیچھے طویل مدتی مقصد جانیں۔",
+    "goal-cta-link": "طویل مدتی مقصد جانیں",
+    "intro1": "ایک شخص نے رضاکارانہ طور پر اپنی قسمت کا مکمل اختیار انسانیت کو دے دیا ہے۔ وہ کل کہاں جاگے گا، ایک سال بعد کیسا دکھے گا، دس سال بعد کیا بنے گا — ہر شخص رائے دے سکتا ہے۔ آپ بھی۔",
+    "participate": "حصہ لیں",
+    "intro2": "تصور کریں، جس بات پر لوگ متفق ہوں وہ ہو سکتی ہے۔ آپ اس کا جسم بدل سکتے ہیں۔ شخصیت بھی۔ حتیٰ کہ اس کی خواہشات بھی۔ آپ کی تجویز کہاں تک جائے گی، یہ آپ پر ہے۔",
+    "prompt": "تصور کریں کہ آپ انسانیت کو رضاکار کی زندگی کے بارے میں کوئی فیصلہ تجویز کر سکتے ہیں۔ آپ اس موقع کو کیسے استعمال کریں گے؟",
+    "start-survey": "کسی دوسرے کے لیے فیصلہ تجویز کریں",
+    "decision-role-title": "دوسرے شخص کی قسمت کا فیصلہ کریں",
+    "preferences-preview": "آپ کے جوابات صرف آپ کی رضامندی سے محفوظ اور شائع کیے جا سکتے ہیں۔",
+    "preferences-title": "خود کو رضاکار تصور کریں",
+    "preferences-copy": "تصور کریں کہ آپ نے اپنی قسمت رضاکارانہ طور پر انسانیت کے سپرد کی ہے۔ آپ چاہیں گے کہ دوسرے کون سے فیصلے کریں؟",
+    "preferences-link": "خود کو اس کی جگہ رکھیں",
+    "q1": "اس صورت حال میں ایک شخص کی قسمت کا مکمل اختیار انسانیت کے پاس ہے۔ آپ کیا تجویز کریں گے؟",
+    "q1help": "اس صورت حال میں کوئی بھی جواب ممکن ہے۔ آپ ایسا کچھ سوچ سکتے ہیں جو کسی نے نہ سوچا ہو، سب کچھ ویسا ہی رہنے دے سکتے ہیں یا تجربے پر ہی سوال اٹھا سکتے ہیں۔ جو ذہن میں آئے لکھیں۔",
+    "answer-label": "آپ کا جواب (کم از کم ۲۰ حروف)",
+    "answer-placeholder": "میں…",
+    "private-note-title": "جواب دینے سے پہلے",
+    "private-note": "آپ کا جواب عوامی ہوگا۔ منتخب اختیارات خود بخود اعداد و شمار میں شامل ہوتے ہیں۔ نام، رابطے کی معلومات اور حقیقی لوگوں کی شناخت ظاہر کرنے والی تفصیلات شامل نہ کریں۔ کوئی بھی آپ کا عوامی جواب ڈاؤن لوڈ، نقل اور آزادانہ طور پر تجزیہ کر سکتا ہے۔ دوسروں کو مل چکی نقلیں واپس نہیں لی جا سکتیں۔ منصوبہ بھیجے گئے تحریری جوابات کا تجزیہ AI سے کرتا ہے۔",
+    "single-choice": "ایک جواب منتخب کریں۔",
+    "other-placeholder": "اپنا جواب واضح کریں…",
+    "other-help": "آپ کا اپنا جواب (زیادہ سے زیادہ ۵۰۰ حروف)",
+    "q2": "اگر آپ اس شخص میں کچھ بدل سکتے تو پہلے کیا بدلتے، اگر کچھ بھی؟",
+    "q3": "اگر اس شخص کی خواہشات آپ کی خواہشات سے ٹکراتیں تو آپ کیا کرتے؟",
+    "q4": "آپ کے خیال میں اس صورت حال میں زیادہ تر لوگ کیا کرنا پسند کریں گے؟",
+    "optional": "آپ کے بارے میں اختیاری سوالات",
+    "gender": "آپ کی جنس کیا ہے؟",
+    "captcha-note": "جواب بھیجنے کے لیے بوٹ کی روک تھام کی جانچ مکمل کریں۔",
+    "submit": "میرا جواب بھیجیں",
+    "results-eyebrow": "سروے کے نتائج",
+    "results-title": "فیصلہ کرنے والے کے کردار میں لوگوں نے کیا جواب دیے؟",
+    "results-copy": "مصنف کا جواب ابتدا سے دستیاب ہے۔ شرکا کے تحریری جوابات ۱۰۰، ۲۰۰، ۵۰۰ اور بعد کے سنگ میل پر گروپوں میں جاری ہوتے ہیں۔ پہلے اعداد و شمار ۱۰۰ درست جوابات پر ظاہر ہوتے ہیں۔",
+    "view-results": "نتائج دیکھیں",
+    "privacy-link": "رازداری",
+    "goal-link": "تجربے کا مقصد",
+    "share-button": "تجربہ شیئر کریں",
+    "share-copied": "لنک کاپی ہو گیا۔ دوسروں کے ساتھ شیئر کریں!",
+    "share-failed": "خودکار طور پر شیئر نہیں ہو سکا۔ ویب سائٹ کا پتہ کاپی کریں۔",
+    "share-text": "ایک شخص نے اپنی قسمت کا مکمل اختیار انسانیت کو دے دیا۔ آپ اس کی زندگی کے ساتھ کیا کریں گے؟ اور اگر وہ زندگی آپ کی ہو؟",
+    "feedback-title": "تجربہ ختم ہونے پر اطلاع حاصل کریں",
+    "feedback-help": "ای میل دینا اختیاری ہے۔ منصوبہ آخری نتائج ای میل سے بھیجنے کا ارادہ رکھتا ہے۔ ای میل کی خدمت ابھی تیار ہو رہی ہے اور آپ کا پتہ نجی رہے گا۔",
+    "feedback-opt-in-label": "میں تجربہ ختم ہونے پر ای میل حاصل کرنا چاہتا ہوں۔",
+    "feedback-email-label": "ای میل پتہ",
+    "feedback-email-placeholder": "you@example.com",
+    "feedback-email-note": "یہ آپ کے عوامی جواب سے الگ محفوظ ہوتا ہے اور صرف تجربے کے نتائج کی خبریں اور اختتام کی ای میل بھیجنے کے لیے استعمال ہوتا ہے۔",
+    "already-submitted": "اس براؤزر سے تجربے کا جواب پہلے ہی بھیجا جا چکا ہے۔ اسی شریک کی آئی ڈی سے جواب بدلا یا دوبارہ بھیجا نہیں جا سکتا۔",
+    "author-title": "بھیجنے سے پہلے",
+    "author-help": "جواب میں آپ کی اپنی رائے ہونی چاہیے۔",
+    "author-confirm": "میں تصدیق کرتا ہوں کہ یہ جواب میری اپنی رائے ہے اور سمجھتا ہوں کہ یہ عوامی طور پر شائع ہوگا۔ میں دوسرے لوگوں کا ذکر یا ان کی خواہشات کا تصور کر سکتا ہوں، مگر ان کی خواہشات کے بارے میں اپنے اندازوں کو ان کی تصدیق شدہ رائے کے طور پر پیش نہیں کروں گا۔",
+    "author-required": "تصدیق کریں کہ جواب آپ کی اپنی رائے ہے۔",
+    "privacy": "آپ کا تحریری جواب عوامی نتائج کے صفحے پر ظاہر ہوگا۔",
+    "genderOptions": [
+      "مرد",
+      "عورت",
+      "دیگر شناخت",
+      "بتانا نہیں چاہتا"
+    ],
+    "required": "تینوں کثیرالانتخاب سوالات کے جواب دیں۔",
+    "captchaMissing": "بوٹ کی روک تھام کی جانچ مکمل کریں۔",
+    "sending": "بھیجا جا رہا ہے…",
+    "success": "شکریہ۔ آپ کا جواب درج ہو گیا ہے۔",
+    "failure": "آپ کا جواب بھیجا نہیں جا سکا۔ کچھ دیر بعد دوبارہ کوشش کریں۔",
+    "network": "نیٹ ورک میں خرابی ہوئی۔ دوبارہ کوشش کریں۔",
+    "intro3": "آپ اس کی زندگی کے ساتھ کیا کریں گے؟",
+    "intro4": "اور اگر آپ اس کی جگہ ہوتے تو اپنے بارے میں کون سا فیصلہ اجنبیوں کے سپرد کرتے؟",
+    "intro5": "یہ ایک فکری تجربہ ہے۔ مرکزی سروے میں لوگ اپنے جواب تجویز کرتے ہیں۔ پیش منظر میں آپ دوسرا کردار آزما کر براؤزر میں اپنا جواب دیکھ سکتے ہیں۔"
   }
 };
 for (const language of Object.values(translations)) {
@@ -631,6 +907,10 @@ let turnstileToken = '';
 window.onTurnstileSuccess = token => { turnstileToken = token; };
 window.onTurnstileExpired = () => { turnstileToken = ''; };
 const supportThanks = {
+  hi: ['प्रयोग के विकास में मदद करना चाहते हैं?', 'परियोजना का समर्थन करें'],
+  bn: ['পরীক্ষার উন্নয়নে সাহায্য করতে চান?', 'প্রকল্পকে সহায়তা করুন'],
+  ur: ['تجربے کی ترقی میں مدد کرنا چاہتے ہیں؟', 'منصوبے کی حمایت کریں'],
+  id: ['Ingin membantu eksperimen berkembang?', 'Dukung proyek'],
   en: ["If you’d like to help the experiment grow", "Support the project"],
   ru: ["Хочешь помочь развитию эксперимента?", "Поддержать проект"],
   es: ["¿Quieres ayudar a que el experimento crezca?", "Apoyar el proyecto"],
@@ -707,9 +987,15 @@ function renderOptions(id, values, name, optional=false) {
 function renderLanguage(lang) {
   const t = { ...translations.en, ...(translations[lang] || {}) };
   activeLanguage = translations[lang] ? lang : 'en';
+  document.title = 'THE HUMAN EXPERIMENT — ' + t['eyebrow'];
+  document.querySelector('meta[name="description"]')?.setAttribute('content', t['intro1']);
+  document.querySelector('meta[property="og:title"]')?.setAttribute('content', t['title']);
+  document.querySelector('meta[property="og:description"]')?.setAttribute('content', t['share-text']);
+  document.querySelector('meta[name="twitter:title"]')?.setAttribute('content', t['title']);
+  document.querySelector('meta[name="twitter:description"]')?.setAttribute('content', t['share-text']);
   document.documentElement.lang = activeLanguage;
-  document.documentElement.dir = activeLanguage === 'ar' ? 'rtl' : 'ltr';
-  document.body.classList.toggle('rtl-language', activeLanguage === 'ar');
+  document.documentElement.dir = ['ar', 'ur'].includes(activeLanguage) ? 'rtl' : 'ltr';
+  document.body.classList.toggle('rtl-language', ['ar', 'ur'].includes(activeLanguage));
   const supportText = supportThanks[activeLanguage] || supportThanks.en;
   const supportTitle = document.querySelector('#support-thanks-title');
   const supportLink = document.querySelector('#support-thanks-link');
@@ -724,8 +1010,8 @@ function renderLanguage(lang) {
     if (Object.prototype.hasOwnProperty.call(t,key)) el.placeholder=t[key];
   });
   const wordmark=document.querySelector('.wordmark');
-  if(wordmark) wordmark.setAttribute('aria-label', activeLanguage==='ar' ? 'الصفحة الرئيسية لتجربة الإنسان' : ({ru:'Главная - The Human Experiment',es:'Inicio - The Human Experiment',pt:'Início - The Human Experiment',zh:'The Human Experiment 首页',de:'The Human Experiment Startseite',ja:'The Human Experiment ホーム',fr:'Accueil - The Human Experiment'}[activeLanguage] || 'The Human Experiment home'));
-  languageSelect.setAttribute('aria-label', ({ru:'Язык',es:'Idioma',pt:'Idioma',zh:'语言',de:'Sprache',ja:'言語',fr:'Langue',ar:'اللغة'}[activeLanguage] || 'Language'));
+  if(wordmark) wordmark.setAttribute('aria-label', activeLanguage==='ar' ? 'الصفحة الرئيسية لتجربة الإنسان' : ({hi:'मुखपृष्ठ - The Human Experiment',bn:'প্রধান পৃষ্ঠা - The Human Experiment',ur:'مرکزی صفحہ - The Human Experiment',id:'Beranda - The Human Experiment',ru:'Главная - The Human Experiment',es:'Inicio - The Human Experiment',pt:'Início - The Human Experiment',zh:'The Human Experiment 首页',de:'The Human Experiment Startseite',ja:'The Human Experiment ホーム',fr:'Accueil - The Human Experiment'}[activeLanguage] || 'The Human Experiment home'));
+  languageSelect.setAttribute('aria-label', ({hi:'भाषा',bn:'ভাষা',ur:'زبان',id:'Bahasa',ru:'Язык',es:'Idioma',pt:'Idioma',zh:'语言',de:'Sprache',ja:'言語',fr:'Langue',ar:'اللغة'}[activeLanguage] || 'Language'));
   renderOptions('q2-options',QUESTION_OPTIONS.q2[activeLanguage],'q2'); renderOptions('q3-options',QUESTION_OPTIONS.q3[activeLanguage],'q3'); renderOptions('q4-options',QUESTION_OPTIONS.q4[activeLanguage],'q4');
   renderOptions('gender-options',t.genderOptions,'gender',true);
   if(charCount) charCount.textContent=`${answer.value.length} / 10000`;
@@ -775,10 +1061,10 @@ syncFeedbackEmailField();
 answer.addEventListener('input',()=>{charCount.textContent=`${answer.value.length} / 10000`;});
 let savedLanguage='';
 try { savedLanguage=localStorage.getItem('human-experiment-language') || ''; } catch {}
-if (!translations[savedLanguage]) {
-  const shareLanguage = window.location.pathname.match(/^\/share\/(en|ru|es|pt|fr|de|zh|ja|ar)$/)?.[1];
-  if (shareLanguage) savedLanguage = shareLanguage;
-}
+const explicitLanguage = new URLSearchParams(window.location.search).get('lang')?.toLowerCase().split('-')[0];
+if (translations[explicitLanguage]) savedLanguage = explicitLanguage;
+const shareLanguage = window.location.pathname.match(/^\/share\/(en|ru|es|pt|fr|de|zh|ja|ar|hi|id|bn|ur)\/?$/)?.[1];
+if (shareLanguage && !translations[explicitLanguage]) savedLanguage = shareLanguage;
 if (!translations[savedLanguage]) {
   const browserLanguages = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en']);
   const detected = browserLanguages.map(value => String(value).toLowerCase().split('-')[0]).find(value => translations[value]);

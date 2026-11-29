@@ -1,6 +1,6 @@
 CREATE TABLE IF NOT EXISTS responses (
   id INTEGER PRIMARY KEY AUTOINCREMENT,
-  language TEXT NOT NULL CHECK (language IN ('en', 'ru', 'es', 'pt', 'zh', 'de', 'ja', 'fr', 'ar')),
+  language TEXT NOT NULL CHECK (language IN ('en', 'ru', 'es', 'pt', 'zh', 'de', 'ja', 'fr', 'ar', 'hi', 'id', 'bn', 'ur')),
   free_answer TEXT NOT NULL CHECK (length(free_answer) BETWEEN 1 AND 10000),
   q2 INTEGER NOT NULL CHECK (q2 BETWEEN 0 AND 6),
   q3 INTEGER NOT NULL CHECK (q3 BETWEEN 0 AND 4),
@@ -88,7 +88,7 @@ CREATE TABLE IF NOT EXISTS public_results_snapshot (
 
 CREATE TABLE IF NOT EXISTS hypothetical_preferences (
   id INTEGER PRIMARY KEY AUTOINCREMENT,
-  language TEXT NOT NULL CHECK (language IN ('en','ru','es','pt','zh','de','ja','fr','ar')),
+  language TEXT NOT NULL CHECK (language IN ('en','ru','es','pt','zh','de','ja','fr','ar','hi','id','bn','ur')),
   answers_json TEXT NOT NULL CHECK (json_valid(answers_json)),
   aggregate_consent INTEGER NOT NULL CHECK (aggregate_consent IN (0,1)),
   delete_token_hash TEXT NOT NULL UNIQUE,

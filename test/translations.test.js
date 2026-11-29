@@ -5,18 +5,19 @@ import { readFileSync } from 'node:fs';
 
 const source = readFileSync(new URL('../public/app.js', import.meta.url), 'utf8');
 const locales = ['en', 'ru', 'es', 'pt', 'zh', 'de', 'ja', 'fr', 'ar'];
-const localePattern = /^  "(en|ru|es|pt|zh|de|ja|fr|ar)": \{/gm;
+const homepageLocales = [...locales, 'id', 'hi', 'bn', 'ur'];
+const localePattern = /^  "(en|ru|es|pt|zh|de|ja|fr|ar|id|hi|bn|ur)": \{/gm;
 const starts = [...source.matchAll(localePattern)];
 
 test('all supported locales have a single, complete set of public-disclosure translations', () => {
-  assert.equal(starts.length, locales.length, 'translation locale count changed unexpectedly');
+  assert.equal(starts.length, homepageLocales.length, 'translation locale count changed unexpectedly');
 
   for (let i = 0; i < starts.length; i++) {
     const locale = starts[i][1];
     const start = starts[i].index;
     const end = starts[i + 1]?.index ?? source.indexOf('\n};', start);
     const block = source.slice(start, end);
-    assert.ok(locales.includes(locale), `unexpected locale: ${locale}`);
+    assert.ok(homepageLocales.includes(locale), `unexpected locale: ${locale}`);
 
     const keys = [...block.matchAll(/^    "([^"]+)":/gm)].map(match => match[1]);
     const duplicates = keys.filter((key, index) => keys.indexOf(key) !== index);
@@ -91,9 +92,10 @@ test('results-page AI and hypothetical-preferences dictionaries are complete in 
     const line = results.split('\n').find(candidate => candidate.startsWith('const ' + dictionaryName + '='));
     assert.ok(line, dictionaryName + ' dictionary must exist');
     const dictionary = JSON.parse(JSON.stringify(runInNewContext(line + ';' + dictionaryName)));
-    assert.deepEqual(Object.keys(dictionary).sort(), [...locales].sort(), dictionaryName + ' must define all nine locales');
+    const dictionaryLocales = [...locales, 'id', 'hi', 'bn', 'ur'];
+    assert.deepEqual(Object.keys(dictionary).sort(), [...dictionaryLocales].sort(), dictionaryName + ' locale coverage');
     const keys = Object.keys(dictionary.en);
-    for (const locale of locales) {
+    for (const locale of dictionaryLocales) {
       assert.deepEqual(Object.keys(dictionary[locale]).sort(), [...keys].sort(),
         dictionaryName + ' keys must match English for ' + locale);
     }
@@ -117,13 +119,13 @@ test('goal and privacy page text keys exist in every locale', () => {
     const source = readFileSync(new URL('../public/' + page.script, import.meta.url), 'utf8');
     const html = readFileSync(new URL('../public/' + page.html, import.meta.url), 'utf8');
     const requiredKeys = [...new Set([...html.matchAll(/data-t="([^"]+)"/g)].map(match => match[1]))];
-    const starts = [...source.matchAll(/^\s{0,2}(en|ru|es|pt|zh|de|ja|fr|ar):\s*\{/gm)];
-    assert.equal(starts.length, locales.length, page.script + ' must define all nine locales');
+    const starts = [...source.matchAll(/^\s{0,2}(en|ru|es|pt|zh|de|ja|fr|ar|hi|id|bn|ur):\s*\{/gm)];
+    assert.equal(starts.length, locales.length + 4, page.script + ' must define all thirteen locales');
     for (let i = 0; i < starts.length; i++) {
       const locale = starts[i][1];
       const block = source.slice(starts[i].index, starts[i + 1]?.index ?? source.length);
       for (const key of requiredKeys) {
-        assert.match(block, new RegExp('\\b' + key + ':'), page.script + ' missing ' + key + ' for ' + locale);
+        assert.match(block, new RegExp('(?:\\b|\")' + key + '\"?:'), page.script + ' missing ' + key + ' for ' + locale);
       }
     }
   }
@@ -178,17 +180,17 @@ test('Arabic hypothetical-preferences labels do not say default preferences', ()
   assert.match(preferences, /voiceCard:'التفضيلات المفترضة'/);
 });
 
-test('every homepage translation key and placeholder exists in all nine locales', () => {
+test('every homepage translation key and placeholder exists in every homepage locale', () => {
   const html = readFileSync(new URL('../public/index.html', import.meta.url), 'utf8');
   const app = readFileSync(new URL('../public/app.js', import.meta.url), 'utf8');
   const keys = [...new Set([...html.matchAll(/data-i18n="([^"]+)"/g)].map(match => match[1]))];
   const placeholders = [...new Set([...html.matchAll(/data-i18n-placeholder="([^"]+)"/g)].map(match => match[1]))];
   for (const key of keys) {
-    assert.equal((app.match(new RegExp('"' + key + '":', 'g')) || []).length, locales.length,
+    assert.equal((app.match(new RegExp('"' + key + '":', 'g')) || []).length, homepageLocales.length,
       'homepage translation "' + key + '" must exist in every locale');
   }
   for (const key of placeholders) {
-    assert.equal((app.match(new RegExp('"' + key + '":', 'g')) || []).length, locales.length,
+    assert.equal((app.match(new RegExp('"' + key + '":', 'g')) || []).length, homepageLocales.length,
       'homepage placeholder "' + key + '" must exist in every locale');
   }
 });
@@ -197,8 +199,9 @@ test('the active personal-preferences questionnaire translates all existing answ
   const script = readFileSync(new URL('../public/preference-questions.js', import.meta.url), 'utf8');
   const questionnaire = runInNewContext(script + '\npreferenceQuestions');
 
-  assert.deepEqual(Object.keys(questionnaire).sort(), [...locales].sort());
-  for (const locale of locales) {
+  const questionnaireLocales = [...locales, 'hi', 'id', 'bn', 'ur'];
+  assert.deepEqual(Object.keys(questionnaire).sort(), [...questionnaireLocales].sort());
+  for (const locale of questionnaireLocales) {
     const entry = questionnaire[locale];
     for (const [key, count] of Object.entries({ questions: 3, helpers: 3, scope: 6, motivation: 9, summaryLabels: 3 })) {
       assert.equal(entry[key].length, count, `${locale}: ${key}`);
@@ -216,9 +219,9 @@ test('both homepage role actions and the strengthened survey prompt are localize
   const end = source.indexOf('\n};');
   const localized = runInNewContext(source.slice(0, end + 3) + '\ntranslations');
   for (const key of ['decision-role-title', 'prompt', 'start-survey', 'preferences-title', 'preferences-copy', 'preferences-preview', 'preferences-link', 'q1']) {
-    const values = locales.map(locale => localized[locale][key]);
+    const values = homepageLocales.map(locale => localized[locale][key]);
     assert.ok(values.every(value => typeof value === 'string' && value.trim()), key);
-    assert.equal(new Set(values).size, locales.length, key);
+    assert.equal(new Set(values).size, homepageLocales.length, key);
   }
 });
 
@@ -229,7 +232,7 @@ test('published option labels map to the same survey choice in all nine language
   const options = readFileSync(new URL('../public/survey-options.js', import.meta.url), 'utf8');
   const results = readFileSync(new URL('../public/results.js', import.meta.url), 'utf8');
   const translate = results.slice(results.indexOf('function translateOption('), results.indexOf('function makeBars('));
-  for (const lang of locales) {
+  for (const lang of [...locales, 'hi', 'id', 'bn', 'ur']) {
     const ui = runInNewContext(options + '\n' + translate + '\n({translateOption, QUESTION_OPTIONS})', {lang});
     for (const question of ['q2','q3','q4']) {
       const labels = ui.QUESTION_OPTIONS[question][lang];

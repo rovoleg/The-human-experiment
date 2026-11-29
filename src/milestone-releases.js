@@ -62,7 +62,7 @@ const AUTHOR_V1={
 };
 const CHOICES={
   collective:{q2:['0','1','2','3','4','5','6'],q3:['0','1','2','3','4'],q4:['0','1','2','3','4','5','6']},
-  hypothetical:{scope:['none','preapproved','veto','trust_conditions','unlimited','other'],motivation:['desires','reality','hope','similarity','understanding','contribute','curiosity','other','none'],languages:['en','ru','es','pt','zh','de','ja','fr','ar']}
+  hypothetical:{scope:['none','preapproved','veto','trust_conditions','unlimited','other'],motivation:['desires','reality','hope','similarity','understanding','contribute','curiosity','other','none'],languages:['en','ru','es','pt','zh','de','ja','fr','ar','hi','id','bn','ur']}
 };
 export function aggregateCounts(stream,release){
   config(stream);

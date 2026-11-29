@@ -9,7 +9,11 @@ const QUESTION_OPTIONS = {
     de: ["Aussehen oder Körper", "Charakter oder Persönlichkeit", "Lebensstil oder Gewohnheiten", "Alles, was ich für nötig halte", "Ich würde nichts ändern", "Ich würde die Person selbst entscheiden lassen", "Sonstiges"],
     ja: ["外見や身体", "性格や人格", "生活様式や習慣", "必要だと思うすべて", "何も変えない", "何を変えるか本人に決めてもらう", "その他"],
     fr: ["Apparence ou corps", "Caractère ou personnalité", "Mode de vie ou habitudes", "Tout ce que je juge nécessaire", "Je ne changerais rien", "Je le laisserais décider quoi changer", "Autre"],
-    ar: ["المظهر أو الجسد", "الشخصية أو الطباع", "نمط الحياة أو العادات", "كل ما أراه ضروريًا", "لن أغيّر شيئًا", "أترك له قرار ما يريد تغييره", "أخرى"]
+    ar: ["المظهر أو الجسد", "الشخصية أو الطباع", "نمط الحياة أو العادات", "كل ما أراه ضروريًا", "لن أغيّر شيئًا", "أترك له قرار ما يريد تغييره", "أخرى"],
+    hi: ["रूप या शरीर","स्वभाव या व्यक्तित्व","जीवनशैली या आदतें","वह सब जिसे मैं आवश्यक समझूँ","मैं कुछ नहीं बदलूँगा","क्या बदलना है, यह उसे तय करने दूँगा","अन्य"],
+    id: ["Penampilan atau tubuh","Watak atau kepribadian","Gaya hidup atau kebiasaan","Semua yang saya anggap perlu","Saya tidak akan mengubah apa pun","Saya akan membiarkannya memutuskan apa yang diubah","Lainnya"],
+    bn: ["চেহারা বা শরীর","চরিত্র বা ব্যক্তিত্ব","জীবনযাপন বা অভ্যাস","যা যা প্রয়োজন মনে করব সব","আমি কিছুই বদলাব না","কী বদলাবে তা তাঁকেই ঠিক করতে দেব","অন্যান্য"],
+    ur: ["ظاہری شکل یا جسم","مزاج یا شخصیت","طرز زندگی یا عادات","ہر وہ چیز جسے میں ضروری سمجھوں","میں کچھ نہیں بدلوں گا","کیا بدلنا ہے، یہ اسی کو طے کرنے دوں گا","دیگر"]
   },
   q3: {
     en: ["Respect their wishes", "Try to reach an agreement", "Do what I wanted anyway", "It would depend on the situation", "Other"],
@@ -20,7 +24,11 @@ const QUESTION_OPTIONS = {
     de: ["Ihre Wünsche respektieren", "Eine Einigung suchen", "Trotzdem tun, was ich will", "Es kommt auf die Situation an", "Sonstiges"],
     ja: ["本人の希望を尊重する", "合意を目指す", "それでも自分の望むとおりにする", "状況による", "その他"],
     fr: ["Respecter ses souhaits", "Essayer de trouver un accord", "Faire quand même ce que je veux", "Cela dépendrait de la situation", "Autre"],
-    ar: ["احترام رغباته", "محاولة التوصل إلى اتفاق", "فعل ما أريده على أي حال", "يعتمد على الموقف", "أخرى"]
+    ar: ["احترام رغباته", "محاولة التوصل إلى اتفاق", "فعل ما أريده على أي حال", "يعتمد على الموقف", "أخرى"],
+    hi: ["उसकी इच्छाओं का सम्मान करूँगा","सहमति तक पहुँचने की कोशिश करूँगा","फिर भी अपनी इच्छा के अनुसार करूँगा","स्थिति पर निर्भर करेगा","अन्य"],
+    id: ["Menghormati keinginannya","Mencoba mencapai kesepakatan","Tetap melakukan yang saya inginkan","Bergantung pada situasi","Lainnya"],
+    bn: ["তাঁর ইচ্ছাকে সম্মান করব","সমঝোতায় পৌঁছানোর চেষ্টা করব","তবুও নিজের ইচ্ছামতো করব","পরিস্থিতির ওপর নির্ভর করবে","অন্যান্য"],
+    ur: ["اس کی خواہشات کا احترام کروں گا","اتفاق تک پہنچنے کی کوشش کروں گا","پھر بھی اپنی مرضی کروں گا","صورت حال پر منحصر ہوگا","دیگر"]
   },
   q4: {
     en: ["Leave the person as they are", "Help them and improve their life", "Change them according to my own ideas", "Use the person for personal gain", "Let the person decide their own fate", "Not sure", "Other"],
@@ -31,6 +39,10 @@ const QUESTION_OPTIONS = {
     de: ["Die Person so lassen, wie sie ist", "Ihr helfen und ihr Leben verbessern", "Sie nach meinen Vorstellungen ändern", "Sie für eigene Interessen nutzen", "Die Person über ihr Schicksal entscheiden lassen", "Unsicher", "Sonstiges"],
     ja: ["そのままにする", "助けて生活を改善する", "自分の考えに合わせて変える", "自分の利益のために利用する", "本人に運命を決めてもらう", "わからない", "その他"],
     fr: ["Laisser la personne telle quelle", "L’aider et améliorer sa vie", "La changer selon mes idées", "L’utiliser à mes propres fins", "La laisser décider de son destin", "Je ne sais pas", "Autre"],
-    ar: ["ترك الشخص كما هو", "مساعدته وتحسين حياته", "تغييره وفق أفكاري", "استغلاله لمصالحي", "ترك الشخص يقرر مصيره", "لست متأكدًا", "أخرى"]
+    ar: ["ترك الشخص كما هو", "مساعدته وتحسين حياته", "تغييره وفق أفكاري", "استغلاله لمصالحي", "ترك الشخص يقرر مصيره", "لست متأكدًا", "أخرى"],
+    hi: ["व्यक्ति को जैसा है वैसा रहने देना","उसकी मदद करना और जीवन बेहतर बनाना","अपने विचारों के अनुसार उसे बदलना","अपने लाभ के लिए उसका उपयोग करना","उसे अपना भविष्य खुद तय करने देना","निश्चित नहीं","अन्य"],
+    id: ["Membiarkan orang itu seperti semula","Membantu dan memperbaiki hidupnya","Mengubahnya sesuai gagasan saya sendiri","Memanfaatkannya demi keuntungan pribadi","Membiarkannya menentukan nasib sendiri","Tidak yakin","Lainnya"],
+    bn: ["মানুষটিকে যেমন আছেন তেমন রাখা","তাঁকে সাহায্য করা ও জীবন উন্নত করা","নিজের ধারণা অনুযায়ী তাঁকে বদলানো","নিজের লাভের জন্য তাঁকে ব্যবহার করা","তাঁকে নিজের ভাগ্য ঠিক করতে দেওয়া","নিশ্চিত নই","অন্যান্য"],
+    ur: ["شخص کو جیسا ہے ویسا رہنے دینا","اس کی مدد کرنا اور زندگی بہتر بنانا","اپنے خیالات کے مطابق اسے بدلنا","اپنے فائدے کے لیے اسے استعمال کرنا","اسے اپنی قسمت خود طے کرنے دینا","یقین نہیں","دیگر"]
   }
 };

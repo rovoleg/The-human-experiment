@@ -1,5 +1,9 @@
 (() => {
   const labels = {
+    hi:['उत्तर दिखाएँ','सूची','कार्ड','पिछला','अगला'],
+    id:['Tampilkan jawaban','Daftar','Kartu','Sebelumnya','Berikutnya'],
+    bn:['উত্তর দেখান','তালিকা','কার্ড','আগের','পরবর্তী'],
+    ur:['جوابات دکھائیں','فہرست','کارڈ','پچھلا','اگلا'],
     en:['Display answers','List','Cards','Previous','Next'],
     ru:['Вид ответов','Строки','Карточки','Предыдущие','Следующие'],
     es:['Vista de respuestas','Lista','Tarjetas','Anterior','Siguiente'],
