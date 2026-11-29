@@ -1,5 +1,9 @@
 (() => {
   const supportText = {
+    hi: {"title":"THE HUMAN EXPERIMENT का समर्थन करें","language":"भाषा","heading":"लेखक और परियोजना का समर्थन करें","introHeading":"मुझे खुशी है कि ऐसा कुछ मौजूद है","intro":"मैंने दो सवाल सोचे। आप किसी और के लिए क्या चुनेंगे? और दूसरों को अपने लिए क्या चुनने देंगे? इस प्रयोग का सबसे रोचक हिस्सा मैं नहीं लिख सकता। आप में से कोई उसे लिखेगा।","introFuture":"यदि आप चाहते हैं कि यह कहानी आगे बढ़े, तो आप किसी भी राशि का दान देकर परियोजना का समर्थन कर सकते हैं।","introContribution":"आपका दान सीधे मुझे मिलता है और साइट तथा शोध को अधिक समय देने में मदद करता है। इसे संभव बनाने के लिए धन्यवाद।","donate":"इस कहानी का समर्थन करें 🤍🌱","asset":"क्रिप्टोकरेंसी","network":"नेटवर्क","qrAlt":"वॉलेट पते का QR कोड","copy":"वॉलेट पता कॉपी करें","warning":"केवल {network} पर {asset}।","transfer":"भेजने से पहले मुद्रा, नेटवर्क और पता जाँच लें, ताकि आपका सहयोग सही जगह पहुँचे।","payment":"यहाँ आने के लिए धन्यवाद ❤️","copied":"पता कॉपी किया गया","copyFailed":"कॉपी नहीं हो सका। ऊपर दिया गया पता चुनकर स्वयं कॉपी करें।"},
+    id: {"title":"Dukung THE HUMAN EXPERIMENT","language":"Bahasa","heading":"Dukung pembuat dan proyek","introHeading":"Saya senang hal seperti ini ada","intro":"Saya memikirkan dua pertanyaan. Apa yang akan Anda pilih untuk orang lain? Dan pilihan apa untuk diri Anda yang akan Anda percayakan kepada orang lain? Bagian paling menarik dari eksperimen ini tidak bisa saya tulis. Salah satu dari Anda akan menulisnya.","introFuture":"Jika Anda ingin kisah ini berlanjut, Anda dapat mendukung proyek dengan donasi berapa pun.","introContribution":"Donasi Anda langsung saya terima dan membantu saya meluangkan lebih banyak waktu untuk situs dan penelitian. Terima kasih telah mewujudkannya.","donate":"Dukung kisah ini 🤍🌱","asset":"Mata uang kripto","network":"Jaringan","qrAlt":"Kode QR alamat dompet","copy":"Salin alamat dompet","warning":"Hanya {asset} di {network}.","transfer":"Pastikan dukungan Anda sampai ke tujuan: periksa mata uang, jaringan, dan alamat sebelum mengirim.","payment":"Terima kasih sudah hadir ❤️","copied":"Alamat disalin","copyFailed":"Gagal menyalin. Silakan pilih dan salin alamat di atas secara manual."},
+    bn: {"title":"THE HUMAN EXPERIMENT-কে সহায়তা করুন","language":"ভাষা","heading":"লেখক ও প্রকল্পকে সহায়তা করুন","introHeading":"এমন কিছু আছে জেনে আমি আনন্দিত","intro":"আমি দুটি প্রশ্ন ভেবেছি। আপনি অন্য কারও জন্য কী বেছে নেবেন? আর নিজের জন্য কোন পছন্দ অন্যদের হাতে ছেড়ে দেবেন? এই পরীক্ষার সবচেয়ে আকর্ষণীয় অংশটি আমি লিখতে পারি না। আপনাদের কেউ তা লিখবেন।","introFuture":"এই গল্প এগিয়ে যাক চাইলে আপনি যেকোনো পরিমাণ অনুদান দিয়ে প্রকল্পকে সহায়তা করতে পারেন।","introContribution":"আপনার অনুদান সরাসরি আমার কাছে আসে এবং সাইট ও গবেষণায় আরও সময় দিতে সাহায্য করে। এটি সম্ভব করার জন্য ধন্যবাদ।","donate":"এই গল্পকে সহায়তা করুন 🤍🌱","asset":"ক্রিপ্টোকারেন্সি","network":"নেটওয়ার্ক","qrAlt":"ওয়ালেট ঠিকানার QR কোড","copy":"ওয়ালেট ঠিকানা কপি করুন","warning":"শুধু {network}-এ {asset}।","transfer":"আপনার সহায়তা যেন সঠিক গন্তব্যে পৌঁছায়: পাঠানোর আগে মুদ্রা, নেটওয়ার্ক ও ঠিকানা যাচাই করুন।","payment":"এখানে থাকার জন্য ধন্যবাদ ❤️","copied":"ঠিকানা কপি হয়েছে","copyFailed":"কপি করা যায়নি। উপরের ঠিকানাটি নির্বাচন করে নিজে কপি করুন।"},
+    ur: {"title":"THE HUMAN EXPERIMENT کی حمایت کریں","language":"زبان","heading":"مصنف اور منصوبے کی حمایت کریں","introHeading":"مجھے خوشی ہے کہ ایسی کوئی چیز موجود ہے","intro":"میں نے دو سوال سوچے۔ آپ کسی دوسرے کے لیے کیا چنیں گے؟ اور اپنے لیے کون سا انتخاب دوسروں کے سپرد کریں گے؟ اس تجربے کا سب سے دلچسپ حصہ میں نہیں لکھ سکتا۔ آپ میں سے کوئی اسے لکھے گا۔","introFuture":"اگر آپ چاہتے ہیں کہ یہ کہانی آگے بڑھے تو آپ کسی بھی رقم کا عطیہ دے کر منصوبے کی حمایت کر سکتے ہیں۔","introContribution":"آپ کا عطیہ براہ راست مجھے ملتا ہے اور ویب سائٹ اور تحقیق کو زیادہ وقت دینے میں مدد کرتا ہے۔ اسے ممکن بنانے کے لیے شکریہ۔","donate":"اس کہانی کی حمایت کریں 🤍🌱","asset":"کرپٹو کرنسی","network":"نیٹ ورک","qrAlt":"والیٹ کے پتے کا QR کوڈ","copy":"والیٹ کا پتہ کاپی کریں","warning":"صرف {network} پر {asset}۔","transfer":"اپنی مدد صحیح جگہ پہنچائیں: بھیجنے سے پہلے کرنسی، نیٹ ورک اور پتہ جانچ لیں۔","payment":"یہاں آنے کا شکریہ ❤️","copied":"پتہ کاپی ہو گیا","copyFailed":"کاپی نہیں ہو سکا۔ اوپر دیا گیا پتہ منتخب کر کے خود کاپی کریں۔"},
     en: {
       title: "Support THE HUMAN EXPERIMENT",
       language: "Language",
@@ -171,82 +175,6 @@
       copied: "تم نسخ العنوان",
       copyFailed: "تعذّر النسخ. حدّد العنوان أعلاه وانسخه يدويًا.",
     },
-    hi: {
-      "title": "THE HUMAN EXPERIMENT का समर्थन करें",
-      "language": "भाषा",
-      "heading": "लेखक और परियोजना का समर्थन करें",
-      "introHeading": "मुझे खुशी है कि ऐसा कुछ मौजूद है",
-      "intro": "मैंने दो सवाल सोचे। आप किसी और के लिए क्या चुनेंगे? और दूसरों को अपने लिए क्या चुनने देंगे? इस प्रयोग का सबसे रोचक हिस्सा मैं नहीं लिख सकता। आप में से कोई उसे लिखेगा।",
-      "introFuture": "यदि आप चाहते हैं कि यह कहानी आगे बढ़े, तो आप किसी भी राशि का दान देकर परियोजना का समर्थन कर सकते हैं।",
-      "introContribution": "आपका दान सीधे मुझे मिलता है और साइट तथा शोध को अधिक समय देने में मदद करता है। इसे संभव बनाने के लिए धन्यवाद।",
-      "donate": "इस कहानी का समर्थन करें 🤍🌱",
-      "asset": "क्रिप्टोकरेंसी",
-      "network": "नेटवर्क",
-      "qrAlt": "वॉलेट पते का QR कोड",
-      "copy": "वॉलेट पता कॉपी करें",
-      "warning": "केवल {network} पर {asset}।",
-      "transfer": "भेजने से पहले मुद्रा, नेटवर्क और पता जाँच लें, ताकि आपका सहयोग सही जगह पहुँचे।",
-      "payment": "यहाँ आने के लिए धन्यवाद ❤️",
-      "copied": "पता कॉपी किया गया",
-      "copyFailed": "कॉपी नहीं हो सका। ऊपर दिया गया पता चुनकर स्वयं कॉपी करें।"
-    },
-    id: {
-      "title": "Dukung THE HUMAN EXPERIMENT",
-      "language": "Bahasa",
-      "heading": "Dukung pembuat dan proyek",
-      "introHeading": "Saya senang hal seperti ini ada",
-      "intro": "Saya memikirkan dua pertanyaan. Apa yang akan Anda pilih untuk orang lain? Dan pilihan apa untuk diri Anda yang akan Anda percayakan kepada orang lain? Bagian paling menarik dari eksperimen ini tidak bisa saya tulis. Salah satu dari Anda akan menulisnya.",
-      "introFuture": "Jika Anda ingin kisah ini berlanjut, Anda dapat mendukung proyek dengan donasi berapa pun.",
-      "introContribution": "Donasi Anda langsung saya terima dan membantu saya meluangkan lebih banyak waktu untuk situs dan penelitian. Terima kasih telah mewujudkannya.",
-      "donate": "Dukung kisah ini 🤍🌱",
-      "asset": "Mata uang kripto",
-      "network": "Jaringan",
-      "qrAlt": "Kode QR alamat dompet",
-      "copy": "Salin alamat dompet",
-      "warning": "Hanya {asset} di {network}.",
-      "transfer": "Pastikan dukungan Anda sampai ke tujuan: periksa mata uang, jaringan, dan alamat sebelum mengirim.",
-      "payment": "Terima kasih sudah hadir ❤️",
-      "copied": "Alamat disalin",
-      "copyFailed": "Gagal menyalin. Silakan pilih dan salin alamat di atas secara manual."
-    },
-    bn: {
-      "title": "THE HUMAN EXPERIMENT-কে সহায়তা করুন",
-      "language": "ভাষা",
-      "heading": "লেখক ও প্রকল্পকে সহায়তা করুন",
-      "introHeading": "এমন কিছু আছে জেনে আমি আনন্দিত",
-      "intro": "আমি দুটি প্রশ্ন ভেবেছি। আপনি অন্য কারও জন্য কী বেছে নেবেন? আর নিজের জন্য কোন পছন্দ অন্যদের হাতে ছেড়ে দেবেন? এই পরীক্ষার সবচেয়ে আকর্ষণীয় অংশটি আমি লিখতে পারি না। আপনাদের কেউ তা লিখবেন।",
-      "introFuture": "এই গল্প এগিয়ে যাক চাইলে আপনি যেকোনো পরিমাণ অনুদান দিয়ে প্রকল্পকে সহায়তা করতে পারেন।",
-      "introContribution": "আপনার অনুদান সরাসরি আমার কাছে আসে এবং সাইট ও গবেষণায় আরও সময় দিতে সাহায্য করে। এটি সম্ভব করার জন্য ধন্যবাদ।",
-      "donate": "এই গল্পকে সহায়তা করুন 🤍🌱",
-      "asset": "ক্রিপ্টোকারেন্সি",
-      "network": "নেটওয়ার্ক",
-      "qrAlt": "ওয়ালেট ঠিকানার QR কোড",
-      "copy": "ওয়ালেট ঠিকানা কপি করুন",
-      "warning": "শুধু {network}-এ {asset}।",
-      "transfer": "আপনার সহায়তা যেন সঠিক গন্তব্যে পৌঁছায়: পাঠানোর আগে মুদ্রা, নেটওয়ার্ক ও ঠিকানা যাচাই করুন।",
-      "payment": "এখানে থাকার জন্য ধন্যবাদ ❤️",
-      "copied": "ঠিকানা কপি হয়েছে",
-      "copyFailed": "কপি করা যায়নি। উপরের ঠিকানাটি নির্বাচন করে নিজে কপি করুন।"
-    },
-    ur: {
-      "title": "THE HUMAN EXPERIMENT کی حمایت کریں",
-      "language": "زبان",
-      "heading": "مصنف اور منصوبے کی حمایت کریں",
-      "introHeading": "مجھے خوشی ہے کہ ایسی کوئی چیز موجود ہے",
-      "intro": "میں نے دو سوال سوچے۔ آپ کسی دوسرے کے لیے کیا چنیں گے؟ اور اپنے لیے کون سا انتخاب دوسروں کے سپرد کریں گے؟ اس تجربے کا سب سے دلچسپ حصہ میں نہیں لکھ سکتا۔ آپ میں سے کوئی اسے لکھے گا۔",
-      "introFuture": "اگر آپ چاہتے ہیں کہ یہ کہانی آگے بڑھے تو آپ کسی بھی رقم کا عطیہ دے کر منصوبے کی حمایت کر سکتے ہیں۔",
-      "introContribution": "آپ کا عطیہ براہ راست مجھے ملتا ہے اور ویب سائٹ اور تحقیق کو زیادہ وقت دینے میں مدد کرتا ہے۔ اسے ممکن بنانے کے لیے شکریہ۔",
-      "donate": "اس کہانی کی حمایت کریں 🤍🌱",
-      "asset": "کرپٹو کرنسی",
-      "network": "نیٹ ورک",
-      "qrAlt": "والیٹ کے پتے کا QR کوڈ",
-      "copy": "والیٹ کا پتہ کاپی کریں",
-      "warning": "صرف {network} پر {asset}۔",
-      "transfer": "اپنی مدد صحیح جگہ پہنچائیں: بھیجنے سے پہلے کرنسی، نیٹ ورک اور پتہ جانچ لیں۔",
-      "payment": "یہاں آنے کا شکریہ ❤️",
-      "copied": "پتہ کاپی ہو گیا",
-      "copyFailed": "کاپی نہیں ہو سکا۔ اوپر دیا گیا پتہ منتخب کر کے خود کاپی کریں۔"
-    },
   };
 
   const evmAddress = '0xbFEB0D358F2352533D56bDeBB819Be99458D45Cb';
@@ -363,3 +291,4 @@
   document.querySelector('.support-card').hidden = false;
   select.hidden = false;
 })();
+
