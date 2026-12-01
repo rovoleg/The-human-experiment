@@ -106,10 +106,9 @@
 
       <div class="turnstile-wrap" hidden><div class="cf-turnstile" id="preferences-turnstile" data-sitekey="0x4AAAAAAFXnc77nuap7FdMr" data-theme="light" data-callback="onPreferenceTurnstileSuccess" data-expired-callback="onPreferenceTurnstileExpired" data-error-callback="onPreferenceTurnstileExpired"></div></div>
       <p class="privacy-copy" id="preferences-submission-notice" data-pref-i18n="submissionNotice" hidden></p>
-      <p class="privacy-hint" id="preferences-submit-status" hidden role="status" aria-live="polite" data-pref-i18n="saveDisabled"></p>
+      <p class="privacy-hint" id="preferences-submit-status" role="status" aria-live="polite" data-pref-i18n="saveDisabled"></p>
       <div class="action-row">
-        <button type="button" id="submit-preferences" aria-describedby="preferences-submission-notice" hidden disabled data-pref-i18n="saveButton">Сохранить мой ответ</button>
-        <button type="button" id="show-summary">Посмотреть мой ответ</button>
+        <button type="button" id="submit-preferences" aria-describedby="preferences-submission-notice" disabled data-pref-i18n="saveButton">Оставить ответ</button>
         <button type="button" class="secondary" id="reset-form">Очистить форму</button>
       </div>
 
@@ -260,14 +259,6 @@
       else if (input !== noMotivation && input.checked && noMotivation) noMotivation.checked = false;
     }));
     function selected(name) { return [...form.querySelectorAll('[name="' + name + '"]:checked')].map(el => el.value); }
-    document.getElementById('show-summary').addEventListener('click', () => {
-      commentField.setCustomValidity(commentField.value.trim().length < 20 ? minimumMessage() : '');
-      const firstInvalid = [...form.querySelectorAll('[required]')].find(field => !field.checkValidity());
-      if (firstInvalid) { firstInvalid.reportValidity(); return; }
-      renderSummary();
-      result.hidden = false;
-      result.scrollIntoView({behavior:'smooth',block:'start'});
-    });
     function renderSummary() {
       const locale = window.preferenceLocale || {};
       const scopeIndex = {none:0,preapproved:1,veto:2,trust_conditions:3,unlimited:4,other:5}[selected('scope')[0]];

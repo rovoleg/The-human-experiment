@@ -115,6 +115,8 @@ test('hypothetical preferences does not submit a native form and starts with sav
   assert.doesNotMatch(html, /preference-question-6|name="use"/);
   assert.doesNotMatch(html, /id="consent-(?:store|public|ai-text)"/);
   assert.match(html, /aria-describedby="preferences-submission-notice"/);
+  assert.match(html, /id="submit-preferences"[^>]*data-pref-i18n="saveButton">Оставить ответ/);
+  assert.doesNotMatch(html, /id="show-summary"/);
   assert.match(html, /consentToStore:true,publicConsent:true,aggregateConsent:true,aiTextConsent:true/);
   assert.match(html, /id="preferences-preview-note"[^>]*>Эта пробная форма не отправляет и не сохраняет ответы\./);
 
