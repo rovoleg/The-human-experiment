@@ -108,7 +108,7 @@ function applyResultsViewLanguage(){
  const notice=document.querySelector('.hypothetical-data-notice');
  if(notice)notice.textContent=words.personalNotice;
 }function applyPreferenceResearchLanguage(){const words=PREFERENCE_RESEARCH_UI[lang]||PREFERENCE_RESEARCH_UI.en;document.querySelectorAll('[data-voice]').forEach(el=>{const key=el.dataset.voice;if(typeof words[key]!=='string')return;const link=el.querySelector('.author-answer-shortcut');if(link){el.childNodes.forEach(node=>{if(node!==link)node.remove();});el.insertBefore(document.createTextNode(words[key]+' '),link);}else{el.textContent=words[key];}});}
-function applyLanguage(){const words=t();document.querySelector('meta[name="description"]')?.setAttribute('content',PERSONAL_RESULTS_PAGE?PREFERENCE_RESEARCH_UI[lang].resultsIntro:words.lead);document.documentElement.lang=lang;document.documentElement.dir=['ar','ur'].includes(lang)?'rtl':'ltr';document.querySelectorAll('[data-t]').forEach(el=>{const k=el.dataset.t;if(typeof words[k]==='string')el.textContent=words[k];});document.querySelectorAll('[data-placeholder]').forEach(el=>el.placeholder=words[el.dataset.placeholder]||UI.en[el.dataset.placeholder]||'');document.querySelectorAll('[data-topic]').forEach(el=>el.textContent=words.topics?.[el.dataset.topic]||UI.en.topics[el.dataset.topic]);const select=$('#page-language');if(select){select.value=lang;const languageLabels={hi:'भाषा',id:'Bahasa',bn:'ভাষা',ur:'زبان',en:'Language',ru:'Язык',es:'Idioma',pt:'Idioma',zh:'语言',de:'Sprache',ja:'言語',fr:'Langue',ar:'اللغة'};select.setAttribute('aria-label',languageLabels[lang]||languageLabels.en);}$('#date-from')?.setAttribute('aria-label',words.fromLabel);$('#date-to')?.setAttribute('aria-label',words.toLabel);$('#results-back').textContent=words.back;document.title=`${(document.querySelector('.preference-page-switcher')?PREFERENCE_RESEARCH_UI[lang]?.resultsTitle:words.answersTitle)||words.answersTitle} - THE HUMAN EXPERIMENT`;applyOpenDataLanguage();applyAIAnalysisLanguage();applyPreferenceResearchLanguage();applyResultsViewLanguage();document.dispatchEvent(new Event('results-language-changed'));}
+function applyLanguage(){const words=t();document.querySelector('meta[name="description"]')?.setAttribute('content',PERSONAL_RESULTS_PAGE?PREFERENCE_RESEARCH_UI[lang].resultsIntro:words.lead);document.documentElement.lang=lang;document.documentElement.dir=['ar','ur'].includes(lang)?'rtl':'ltr';document.querySelectorAll('[data-t]').forEach(el=>{const k=el.dataset.t;if(typeof words[k]==='string')el.textContent=words[k];});document.querySelectorAll('[data-placeholder]').forEach(el=>el.placeholder=words[el.dataset.placeholder]||UI.en[el.dataset.placeholder]||'');document.querySelectorAll('[data-topic]').forEach(el=>el.textContent=words.topics?.[el.dataset.topic]||UI.en.topics[el.dataset.topic]);const select=$('#page-language');if(select){select.value=lang;const languageLabels={hi:'भाषा',id:'Bahasa',bn:'ভাষা',ur:'زبان',en:'Language',ru:'Язык',es:'Idioma',pt:'Idioma',zh:'语言',de:'Sprache',ja:'言語',fr:'Langue',ar:'اللغة'};select.setAttribute('aria-label',languageLabels[lang]||languageLabels.en);}$('#date-from')?.setAttribute('aria-label',words.fromLabel);$('#date-to')?.setAttribute('aria-label',words.toLabel);$('#results-back').textContent=words.back;document.title=`${(document.querySelector('.preference-page-switcher')?PREFERENCE_RESEARCH_UI[lang]?.resultsTitle:words.answersTitle)||words.answersTitle} - THE HUMAN EXPERIMENT`;applyOpenDataLanguage();applyAIAnalysisLanguage();applyPreferenceResearchLanguage();const personalCountLabel=document.getElementById("hypothetical-count-label");if(personalCountLabel)personalCountLabel.textContent=(resultsBreakdownLabels[lang]||resultsBreakdownLabels.en).replace(/[:：]\s*\{participants\}/,'').trim();applyResultsViewLanguage();document.dispatchEvent(new Event('results-language-changed'));}
 function translateOption(question, label) {
  const [english, russian] = String(label || '').split(' / ');
  const index = QUESTION_OPTIONS[question].en.indexOf(english);
@@ -128,19 +128,19 @@ async function loadStats() {
  renderStats(statsSnapshot);
 }
 const resultsBreakdownLabels = {
-  hi: "प्रतिभागियों के उत्तर: {participants} · लेखक का उदाहरण: {author}",
-  id: "Jawaban peserta: {participants} · Contoh penulis: {author}",
-  bn: "অংশগ্রহণকারীদের উত্তর: {participants} · লেখকের উদাহরণ: {author}",
-  ur: "شرکا کے جوابات: {participants} · مصنف کی مثال: {author}",
-  en: "Participant responses: {participants} · Author example: {author}",
-  ru: "Ответы участников: {participants} · Пример автора: {author}",
-  es: "Respuestas de participantes: {participants} · Ejemplo del autor: {author}",
-  pt: "Respostas de participantes: {participants} · Exemplo do autor: {author}",
-  zh: "参与者回答：{participants} · 发起者示例：{author}",
-  de: "Antworten der Teilnehmenden: {participants} · Beispiel des Autors: {author}",
-  ja: "参加者の回答：{participants} · 発案者の例：{author}",
-  fr: "Réponses des participants : {participants} · Exemple de l’auteur : {author}",
-  ar: "إجابات المشاركين: {participants} · مثال صاحب الفكرة: {author}",
+  hi: "प्रतिभागियों के उत्तर: {participants}",
+  id: "Jawaban peserta: {participants}",
+  bn: "অংশগ্রহণকারীদের উত্তর: {participants}",
+  ur: "شرکا کے جوابات: {participants}",
+  en: "Participant responses: {participants}",
+  ru: "Ответы участников: {participants}",
+  es: "Respuestas de participantes: {participants}",
+  pt: "Respostas de participantes: {participants}",
+  zh: "参与者回答：{participants}",
+  de: "Antworten der Teilnehmenden: {participants}",
+  ja: "参加者の回答：{participants}",
+  fr: "Réponses des participants : {participants}",
+  ar: "إجابات المشاركين: {participants}",
 };
 function renderMilestoneNotice(data) {
  window.renderResultsReleaseNotice(document.querySelector('#statistics-section'),'collective',data);
@@ -166,8 +166,7 @@ function renderStats(data) {
  const total = DEMO_MODE ? 101 : Number(data.total);
  $('#total-responses').textContent = format(total);
  $('#results-breakdown').textContent = (resultsBreakdownLabels[lang] || resultsBreakdownLabels.en)
-  .replace('{participants}', () => format(total - 1))
-  .replace('{author}', () => format(1));
+  .replace('{participants}', () => format(total));
  if (DEMO_MODE) {
   ensureDemoNotices();
   const demoUpdatedLabels={hi:"प्रदर्शन डेटा · 101 उत्तर",id:"Data demonstrasi · 101 jawaban",bn:"প্রদর্শনী তথ্য · ১০১টি উত্তর",ur:"نمائشی ڈیٹا · ۱۰۱ جوابات",en:'Demo data · 101 responses',ru:'Демонстрационные данные · 101 ответ',es:'Datos de demostración · 101 respuestas',pt:'Dados de demonstração · 101 respostas',zh:'演示数据 · 101 条回答',de:'Demodaten · 101 Antworten',ja:'デモデータ · 101件の回答',fr:'Données de démonstration · 101 réponses',ar:'بيانات تجريبية · 101 إجابة'};
