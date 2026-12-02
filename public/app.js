@@ -62,6 +62,9 @@ const translations = {
     "captchaMissing": "Please complete the anti-bot check.",
     "sending": "Submitting…",
     "success": "Thank you. Your response has been recorded.",
+    "surveyswap-prompt": "If you came from SurveySwap, claim your Karma for completing this survey:",
+    "surveyswap-link": "Claim SurveySwap Karma",
+    "surveyswap-code": "Manual code:",
     "failure": "We could not submit your response. Please try again in a moment.",
     "network": "A network error occurred. Please try again.",
     "intro3": "What would you do with their life?",
@@ -131,6 +134,9 @@ const translations = {
     "captchaMissing": "Пройди проверку на ботов.",
     "sending": "Отправка…",
     "success": "Спасибо. Твой ответ сохранён.",
+    "surveyswap-prompt": "Если вы пришли из SurveySwap, получите Karma за прохождение анкеты:",
+    "surveyswap-link": "Получить Karma в SurveySwap",
+    "surveyswap-code": "Код вручную:",
     "failure": "Не удалось отправить ответ. Попробуй ещё раз.",
     "network": "Ошибка соединения. Попробуй ещё раз.",
     "intro3": "Что вы предложите сделать с его жизнью?",
@@ -192,6 +198,9 @@ const translations = {
     "captchaMissing": "Completa la verificación anti-bot.",
     "sending": "Enviando…",
     "success": "Gracias. Tu respuesta se ha guardado.",
+    "surveyswap-prompt": "Si llegaste desde SurveySwap, reclama tu Karma por completar esta encuesta:",
+    "surveyswap-link": "Reclamar Karma de SurveySwap",
+    "surveyswap-code": "Código manual:",
     "failure": "No se pudo enviar tu respuesta. Inténtalo de nuevo.",
     "network": "Se produjo un error de conexión. Inténtalo de nuevo.",
     "intro3": "¿Qué propondrías hacer con su vida?",
@@ -261,6 +270,9 @@ const translations = {
     "captchaMissing": "Conclua a verificação anti-bot.",
     "sending": "Enviando…",
     "success": "Obrigado. Sua resposta foi registrada.",
+    "surveyswap-prompt": "Se você veio do SurveySwap, resgate seu Karma por responder a esta pesquisa:",
+    "surveyswap-link": "Resgatar Karma do SurveySwap",
+    "surveyswap-code": "Código manual:",
     "failure": "Não foi possível enviar sua resposta. Tente novamente.",
     "network": "Ocorreu um erro de conexão. Tente novamente.",
     "intro3": "O que você proporia fazer com a vida dessa pessoa?",
@@ -330,6 +342,9 @@ const translations = {
     "captchaMissing": "请完成反机器人验证。",
     "sending": "正在提交…",
     "success": "谢谢，回答已记录。",
+    "surveyswap-prompt": "如果你是从 SurveySwap 来的，可领取完成本问卷的 Karma：",
+    "surveyswap-link": "领取 SurveySwap Karma",
+    "surveyswap-code": "手动输入代码：",
     "failure": "无法提交回答，请稍后重试。",
     "network": "网络错误，请重试。",
     "intro3": "你想怎样安排这个人的人生？",
@@ -399,6 +414,9 @@ const translations = {
     "captchaMissing": "Bitte schließe die Bot-Prüfung ab.",
     "sending": "Wird gesendet…",
     "success": "Danke. Deine Antwort wurde gespeichert.",
+    "surveyswap-prompt": "Wenn du von SurveySwap kommst, hole dir dein Karma für die Teilnahme an dieser Umfrage:",
+    "surveyswap-link": "SurveySwap-Karma erhalten",
+    "surveyswap-code": "Code zur manuellen Eingabe:",
     "failure": "Deine Antwort konnte nicht gesendet werden. Bitte versuche es erneut.",
     "network": "Netzwerkfehler. Bitte versuche es erneut.",
     "intro3": "Was würdest du für sein Leben vorschlagen?",
@@ -468,6 +486,9 @@ const translations = {
     "captchaMissing": "ボット確認を完了してください。",
     "sending": "送信中…",
     "success": "ありがとうございます。回答を記録しました。",
+    "surveyswap-prompt": "SurveySwapから参加した方は、このアンケート完了分のKarmaを受け取れます：",
+    "surveyswap-link": "SurveySwapのKarmaを受け取る",
+    "surveyswap-code": "手動入力コード：",
     "failure": "回答を送信できませんでした。もう一度お試しください。",
     "network": "ネットワークエラーが発生しました。もう一度お試しください。",
     "intro3": "その人の人生について、あなたなら何を提案しますか？",
@@ -537,6 +558,9 @@ const translations = {
     "captchaMissing": "Veuillez effectuer la vérification anti-robot.",
     "sending": "Envoi…",
     "success": "Merci. Votre réponse a été enregistrée.",
+    "surveyswap-prompt": "Si vous venez de SurveySwap, récupérez votre Karma pour avoir répondu à ce questionnaire :",
+    "surveyswap-link": "Récupérer le Karma SurveySwap",
+    "surveyswap-code": "Code à saisir manuellement :",
     "failure": "Impossible d’envoyer votre réponse. Veuillez réessayer.",
     "network": "Une erreur réseau est survenue. Veuillez réessayer.",
     "intro3": "Que proposerais-tu pour sa vie ?",
@@ -606,6 +630,9 @@ const translations = {
     "captchaMissing": "يرجى إكمال اختبار مكافحة الروبوتات.",
     "sending": "جارٍ الإرسال…",
     "success": "شكرًا لك. تم تسجيل إجابتك.",
+    "surveyswap-prompt": "إذا وصلت من SurveySwap، احصل على نقاط Karma لإكمال هذا الاستبيان:",
+    "surveyswap-link": "احصل على Karma من SurveySwap",
+    "surveyswap-code": "رمز الإدخال اليدوي:",
     "failure": "تعذّر إرسال إجابتك. حاول مرة أخرى.",
     "network": "حدث خطأ في الشبكة. حاول مرة أخرى.",
     "intro3": "ماذا تقترح أن يحدث في حياته؟",
@@ -683,6 +710,9 @@ const translations = {
     "captchaMissing": "Selesaikan pemeriksaan anti-bot.",
     "sending": "Mengirim…",
     "success": "Terima kasih. Jawaban Anda telah dicatat.",
+    "surveyswap-prompt": "Jika Anda datang dari SurveySwap, klaim Karma setelah menyelesaikan survei ini:",
+    "surveyswap-link": "Klaim Karma SurveySwap",
+    "surveyswap-code": "Kode manual:",
     "failure": "Jawaban tidak dapat dikirim. Coba lagi sebentar lagi.",
     "network": "Terjadi kesalahan jaringan. Silakan coba lagi.",
     "intro3": "Apa yang akan Anda lakukan dengan hidupnya?",
@@ -752,6 +782,9 @@ const translations = {
     "captchaMissing": "कृपया बॉट-विरोधी जाँच पूरी करें।",
     "sending": "भेजा जा रहा है…",
     "success": "धन्यवाद। आपका उत्तर दर्ज कर लिया गया है।",
+    "surveyswap-prompt": "अगर आप SurveySwap से आए हैं, तो इस सर्वे को पूरा करने का Karma प्राप्त करें:",
+    "surveyswap-link": "SurveySwap Karma प्राप्त करें",
+    "surveyswap-code": "मैन्युअल कोड:",
     "failure": "आपका उत्तर भेजा नहीं जा सका। कृपया थोड़ी देर में फिर कोशिश करें।",
     "network": "नेटवर्क की त्रुटि हुई। कृपया फिर कोशिश करें।",
     "intro3": "आप उसके जीवन के साथ क्या करेंगे?",
@@ -821,6 +854,9 @@ const translations = {
     "captchaMissing": "বট প্রতিরোধের যাচাই সম্পন্ন করুন।",
     "sending": "পাঠানো হচ্ছে…",
     "success": "ধন্যবাদ। আপনার উত্তর নথিভুক্ত হয়েছে।",
+    "surveyswap-prompt": "SurveySwap থেকে এলে, এই সমীক্ষা সম্পূর্ণ করার Karma সংগ্রহ করুন:",
+    "surveyswap-link": "SurveySwap Karma সংগ্রহ করুন",
+    "surveyswap-code": "ম্যানুয়াল কোড:",
     "failure": "উত্তর পাঠানো যায়নি। একটু পরে আবার চেষ্টা করুন।",
     "network": "নেটওয়ার্কে ত্রুটি হয়েছে। আবার চেষ্টা করুন।",
     "intro3": "আপনি তাঁর জীবন নিয়ে কী করবেন?",
@@ -890,6 +926,9 @@ const translations = {
     "captchaMissing": "بوٹ کی روک تھام کی جانچ مکمل کریں۔",
     "sending": "بھیجا جا رہا ہے…",
     "success": "شکریہ۔ آپ کا جواب درج ہو گیا ہے۔",
+    "surveyswap-prompt": "اگر آپ SurveySwap سے آئے ہیں تو اس سروے کو مکمل کرنے کا Karma حاصل کریں:",
+    "surveyswap-link": "SurveySwap Karma حاصل کریں",
+    "surveyswap-code": "دستی کوڈ:",
     "failure": "آپ کا جواب بھیجا نہیں جا سکا۔ کچھ دیر بعد دوبارہ کوشش کریں۔",
     "network": "نیٹ ورک میں خرابی ہوئی۔ دوبارہ کوشش کریں۔",
     "intro3": "آپ اس کی زندگی کے ساتھ کیا کریں گے؟",
@@ -931,6 +970,7 @@ const feedbackEmailInput = document.querySelector('#feedback-email');
 const authorConfirmed = document.querySelector('#author-confirmed');
 const charCount = document.querySelector('#char-count');
 const status = document.querySelector('#form-status');
+const surveySwapCompletion = document.querySelector('#surveyswap-completion');
 const postSubmitShare = document.querySelector('#post-submit-share');
 const footerShare = document.querySelector('#footer-share');
 const shareFeedback = document.querySelector('#share-feedback');
@@ -1107,7 +1147,7 @@ form.addEventListener('submit',async event=>{
     const response=await fetch('/api/submit',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(payload)});
     let result; try { result=await response.json(); } catch { throw new Error('server'); }
     if(!response.ok||!result.ok) { if(result.error==='already_submitted'){status.textContent=t['already-submitted'];status.className='form-status error';throw new Error('already_submitted');} throw new Error(result.error||'submit_failed'); }
-    status.textContent=t.success;status.className='form-status success';if(postSubmitShare)postSubmitShare.hidden=false;const supportPanel=document.querySelector('#post-submit-support');if(supportPanel)supportPanel.hidden=false;form.reset();syncFeedbackEmailField();for(const name of ['q2','q3','q4']){const root=document.getElementById(name+'-options');const wrap=root.querySelector('.other-answer-wrap');const input=root.querySelector('.other-answer-input');wrap.hidden=true;input.required=false;}turnstileToken='';
+    status.textContent=t.success;status.className='form-status success';if(surveySwapCompletion)surveySwapCompletion.hidden=false;if(postSubmitShare)postSubmitShare.hidden=false;const supportPanel=document.querySelector('#post-submit-support');if(supportPanel)supportPanel.hidden=false;form.reset();syncFeedbackEmailField();for(const name of ['q2','q3','q4']){const root=document.getElementById(name+'-options');const wrap=root.querySelector('.other-answer-wrap');const input=root.querySelector('.other-answer-input');wrap.hidden=true;input.required=false;}turnstileToken='';
     if(window.turnstile) window.turnstile.reset(); charCount.textContent='0 / 10000';
     refreshWrittenStatus();
   }catch(error){if(error.message==='already_submitted'){turnstileToken='';if(window.turnstile)window.turnstile.reset();return;}status.textContent=error instanceof TypeError?t.network:t.failure;status.className='form-status error';turnstileToken='';if(window.turnstile)window.turnstile.reset();}
