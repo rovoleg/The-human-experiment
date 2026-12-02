@@ -69,7 +69,8 @@ const translations = {
     "network": "A network error occurred. Please try again.",
     "intro3": "What would you do with their life?",
     "intro4": "And if you were in their place - what decision about yourself would you entrust to strangers?",
-    "intro5": "This is a thought experiment. In the main survey, people propose their own answers. In the preview, you can try the other role and see your answer in your browser."
+    "intro5": "This is a thought experiment. In the main survey, people propose their own answers. In the preview, you can try the other role and see your answer in your browser.",
+    "surveyswap-intro": "P.S. This survey includes Karma you can use to get free survey responses at SurveySwap.io."
   },
   "ru": {
     "eyebrow": "МЕЖДУНАРОДНЫЙ МЫСЛЕННЫЙ ЭКСПЕРИМЕНТ",
@@ -141,7 +142,8 @@ const translations = {
     "network": "Ошибка соединения. Попробуй ещё раз.",
     "intro3": "Что вы предложите сделать с его жизнью?",
     "intro4": "А если на его месте окажетесь вы - какое решение о себе вы доверите незнакомым людям?",
-    "intro5": "Это мысленный эксперимент. В основном опросе каждый предлагает своё решение. В пробной форме можно примерить вторую роль и посмотреть свой ответ прямо в браузере."
+    "intro5": "Это мысленный эксперимент. В основном опросе каждый предлагает своё решение. В пробной форме можно примерить вторую роль и посмотреть свой ответ прямо в браузере.",
+    "surveyswap-intro": "P.S. За участие в этом опросе можно получить Karma и использовать её, чтобы получить ответы на свой опрос на SurveySwap.io."
   },
   "es": {
     "eyebrow": "UN EXPERIMENTO MENTAL INTERNACIONAL",
@@ -206,6 +208,7 @@ const translations = {
     "intro3": "¿Qué propondrías hacer con su vida?",
     "intro4": "Y si estuvieras en su lugar, ¿qué decisión sobre tu vida confiarías a personas desconocidas?",
     "intro5": "Este es un experimento mental. En la encuesta principal, cada persona hace su propuesta. En el formulario de prueba puedes asumir el otro papel y ver tu respuesta en el navegador.",
+    "surveyswap-intro": "P. D. Esta encuesta incluye Karma que puedes usar para obtener respuestas gratuitas para tu propia encuesta en SurveySwap.io.",
     "other-placeholder": "Especifica tu respuesta…",
     "other-help": "Tu propia respuesta (hasta 500 caracteres)",
     "already-submitted": "Este navegador ya ha enviado una respuesta para este experimento. No se puede cambiar ni volver a enviar desde el mismo identificador de participante.",
@@ -278,6 +281,7 @@ const translations = {
     "intro3": "O que você proporia fazer com a vida dessa pessoa?",
     "intro4": "E se fosse você no lugar dela? Que decisão sobre a sua vida confiaria a desconhecidos?",
     "intro5": "Este é um experimento mental. Na pesquisa principal, cada pessoa faz sua proposta. No formulário de teste, você pode assumir o outro papel e ver a sua resposta no navegador.",
+    "surveyswap-intro": "P.S. Esta pesquisa inclui Karma que você pode usar para receber respostas gratuitas para sua própria pesquisa no SurveySwap.io.",
     "other-placeholder": "Especifique sua resposta…",
     "other-help": "Sua própria resposta (até 500 caracteres)",
     "already-submitted": "Este navegador já enviou uma resposta para esta experiência. Não é possível alterar nem enviar outra resposta usando o mesmo identificador de participante.",
@@ -350,6 +354,7 @@ const translations = {
     "intro3": "你想怎样安排这个人的人生？",
     "intro4": "如果换成你，你愿意让陌生人为你做什么决定？",
     "intro5": "这是一项思想实验。主问卷收集每个人自己的提议。你也可以在试填表中体验另一种角色，并在浏览器里查看自己的回答。",
+    "surveyswap-intro": "附注：完成本问卷可获得 Karma，用于在 SurveySwap.io 为你自己的问卷获取免费回答。",
     "other-placeholder": "请填写你的答案…",
     "other-help": "你自己的回答（最多 500 个字符）",
     "already-submitted": "此浏览器已为本实验提交过回答。使用同一参与者标识无法修改或再次提交回答。",
@@ -422,6 +427,7 @@ const translations = {
     "intro3": "Was würdest du für sein Leben vorschlagen?",
     "intro4": "Und wenn du an seiner Stelle wärst - welche Entscheidung über dich würdest du Fremden anvertrauen?",
     "intro5": "Das ist ein Gedankenexperiment. In der Hauptumfrage macht jede Person ihren eigenen Vorschlag. Im Testformular kannst du die andere Rolle einnehmen und deine Antwort im Browser ansehen.",
+    "surveyswap-intro": "P.S. Für die Teilnahme an dieser Umfrage erhältst du Karma, mit dem du auf SurveySwap.io kostenlose Antworten für deine eigene Umfrage bekommen kannst.",
     "other-placeholder": "Bitte gib deine Antwort an …",
     "other-help": "Deine eigene Antwort (bis zu 500 Zeichen)",
     "already-submitted": "Dieser Browser hat für dieses Experiment bereits eine Antwort eingereicht. Mit derselben Teilnehmer-ID kann die Antwort weder geändert noch erneut eingereicht werden.",
@@ -494,6 +500,7 @@ const translations = {
     "intro3": "その人の人生について、あなたなら何を提案しますか？",
     "intro4": "立場が逆だったら、あなたは見知らぬ人たちに自分の何を決めてほしいですか？",
     "intro5": "これは思考実験です。本アンケートでは一人ひとりが案を出します。試用フォームでは逆の立場を体験し、自分の回答をブラウザーで確認できます。",
+    "surveyswap-intro": "追伸：このアンケートにはKarmaが含まれており、SurveySwap.ioで自分のアンケートへの回答を無料で集めるために使えます。",
     "other-placeholder": "回答を入力してください…",
     "other-help": "あなた自身の回答（500文字以内）",
     "already-submitted": "このブラウザーでは、この実験への回答がすでに送信されています。同じ参加者IDから回答を変更したり再送信したりすることはできません。",
@@ -566,6 +573,7 @@ const translations = {
     "intro3": "Que proposerais-tu pour sa vie ?",
     "intro4": "Et si tu étais à sa place, quelle décision sur ta vie confierais-tu à des inconnus ?",
     "intro5": "C’est une expérience de pensée. Dans le questionnaire principal, chacun fait sa proposition. Le formulaire d’essai te permet de prendre l’autre rôle et de voir ta réponse dans ton navigateur.",
+    "surveyswap-intro": "P.-S. Cette enquête vous permet de gagner du Karma, à utiliser sur SurveySwap.io pour obtenir gratuitement des réponses à votre propre enquête.",
     "other-placeholder": "Précisez votre réponse…",
     "other-help": "Votre propre réponse (500 caractères maximum)",
     "already-submitted": "Ce navigateur a déjà envoyé une réponse pour cette expérience. La réponse ne peut pas être modifiée ni renvoyée avec le même identifiant de participant.",
@@ -638,6 +646,7 @@ const translations = {
     "intro3": "ماذا تقترح أن يحدث في حياته؟",
     "intro4": "ولو كنت مكانه، فأي قرار بشأن حياتك ستعهد به إلى أشخاص لا تعرفهم؟",
     "intro5": "هذه تجربة فكرية. في الاستبيان الأساسي يقدم كل شخص اقتراحه. وفي النموذج التجريبي يمكنك تجربة الدور الآخر ورؤية إجابتك في متصفحك.",
+    "surveyswap-intro": "ملاحظة: يتيح لك هذا الاستبيان كسب Karma يمكنك استخدامه للحصول على إجابات مجانية لاستبيانك على SurveySwap.io.",
     "other-placeholder": "يرجى تحديد إجابتك…",
     "other-help": "إجابتك الخاصة (حتى 500 حرف)",
     "already-submitted": "أرسل هذا المتصفح إجابة لهذا البحث من قبل. لا يمكن تعديل الإجابة أو إرسالها مرة أخرى باستخدام معرّف المشارك نفسه.",
@@ -717,7 +726,8 @@ const translations = {
     "network": "Terjadi kesalahan jaringan. Silakan coba lagi.",
     "intro3": "Apa yang akan Anda lakukan dengan hidupnya?",
     "intro4": "Jika Anda berada di posisinya, keputusan apa tentang diri Anda yang akan Anda percayakan kepada orang asing?",
-    "intro5": "Ini adalah eksperimen pikiran. Dalam survei utama, orang mengajukan jawaban sendiri. Dalam pratinjau, Anda dapat mencoba peran lainnya dan melihat jawaban di browser Anda."
+    "intro5": "Ini adalah eksperimen pikiran. Dalam survei utama, orang mengajukan jawaban sendiri. Dalam pratinjau, Anda dapat mencoba peran lainnya dan melihat jawaban di browser Anda.",
+    "surveyswap-intro": "P.S. Survei ini memberikan Karma yang dapat Anda gunakan untuk memperoleh jawaban gratis bagi survei Anda sendiri di SurveySwap.io."
   },
   "hi": {
     "eyebrow": "एक अंतरराष्ट्रीय विचार प्रयोग",
@@ -789,7 +799,8 @@ const translations = {
     "network": "नेटवर्क की त्रुटि हुई। कृपया फिर कोशिश करें।",
     "intro3": "आप उसके जीवन के साथ क्या करेंगे?",
     "intro4": "और यदि आप उसकी जगह हों, तो अपने बारे में कौन सा निर्णय अनजान लोगों को सौंपेंगे?",
-    "intro5": "यह एक विचार प्रयोग है। मुख्य सर्वेक्षण में लोग अपने उत्तर सुझाते हैं। पूर्वावलोकन में आप दूसरी भूमिका आज़मा सकते हैं और अपना उत्तर ब्राउज़र में देख सकते हैं।"
+    "intro5": "यह एक विचार प्रयोग है। मुख्य सर्वेक्षण में लोग अपने उत्तर सुझाते हैं। पूर्वावलोकन में आप दूसरी भूमिका आज़मा सकते हैं और अपना उत्तर ब्राउज़र में देख सकते हैं।",
+    "surveyswap-intro": "पी.एस. इस सर्वे में Karma मिलता है, जिसका उपयोग आप SurveySwap.io पर अपने सर्वे के लिए मुफ़्त जवाब पाने में कर सकते हैं।"
   },
   "bn": {
     "eyebrow": "একটি আন্তর্জাতিক চিন্তার পরীক্ষা",
@@ -861,7 +872,8 @@ const translations = {
     "network": "নেটওয়ার্কে ত্রুটি হয়েছে। আবার চেষ্টা করুন।",
     "intro3": "আপনি তাঁর জীবন নিয়ে কী করবেন?",
     "intro4": "আর আপনি তাঁর জায়গায় থাকলে নিজের সম্পর্কে কোন সিদ্ধান্ত অপরিচিতদের হাতে ছেড়ে দেবেন?",
-    "intro5": "এটি একটি চিন্তার পরীক্ষা। মূল জরিপে মানুষ নিজেদের উত্তর প্রস্তাব করেন। পূর্বরূপে আপনি অন্য ভূমিকাটি চেষ্টা করে ব্রাউজারে নিজের উত্তর দেখতে পারেন।"
+    "intro5": "এটি একটি চিন্তার পরীক্ষা। মূল জরিপে মানুষ নিজেদের উত্তর প্রস্তাব করেন। পূর্বরূপে আপনি অন্য ভূমিকাটি চেষ্টা করে ব্রাউজারে নিজের উত্তর দেখতে পারেন।",
+    "surveyswap-intro": "পুনশ্চ: এই সমীক্ষায় Karma পাওয়া যায়, যা SurveySwap.io-তে আপনার নিজের সমীক্ষার জন্য বিনামূল্যে উত্তর পেতে ব্যবহার করতে পারেন।"
   },
   "ur": {
     "eyebrow": "ایک بین الاقوامی فکری تجربہ",
@@ -933,7 +945,8 @@ const translations = {
     "network": "نیٹ ورک میں خرابی ہوئی۔ دوبارہ کوشش کریں۔",
     "intro3": "آپ اس کی زندگی کے ساتھ کیا کریں گے؟",
     "intro4": "اور اگر آپ اس کی جگہ ہوتے تو اپنے بارے میں کون سا فیصلہ اجنبیوں کے سپرد کرتے؟",
-    "intro5": "یہ ایک فکری تجربہ ہے۔ مرکزی سروے میں لوگ اپنے جواب تجویز کرتے ہیں۔ پیش منظر میں آپ دوسرا کردار آزما کر براؤزر میں اپنا جواب دیکھ سکتے ہیں۔"
+    "intro5": "یہ ایک فکری تجربہ ہے۔ مرکزی سروے میں لوگ اپنے جواب تجویز کرتے ہیں۔ پیش منظر میں آپ دوسرا کردار آزما کر براؤزر میں اپنا جواب دیکھ سکتے ہیں۔",
+    "surveyswap-intro": "نوٹ: اس سروے میں Karma ملتا ہے جسے آپ SurveySwap.io پر اپنے سروے کے لیے مفت جوابات حاصل کرنے میں استعمال کر سکتے ہیں۔"
   }
 };
 for (const language of Object.values(translations)) {
