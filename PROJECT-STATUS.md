@@ -1,5 +1,13 @@
 # THE HUMAN EXPERIMENT — PROJECT STATUS
 
+## Международное SEO опубликовано на humanexperiment.world (2026-12-25)
+
+- По отдельному разрешению владельца опубликован [код 7cd0d981b6bdc90c3fa98ce075fb87f190086060](https://github.com/rovoleg/The-human-experiment/commit/7cd0d981b6bdc90c3fa98ce075fb87f190086060) из чистой ветки `experiment/hypothetical-preferences-prototype` на HEAD `c36a332b1196320901bf5458c96c154b400f1e0c`. Последний коммит менял только статус. Предварительно проверен Preview `a62103e3`, локально прошли 173 из 173 тестов и git diff --check.
+- Cloudflare Worker `the-human-experiment` переведён с версии `a894791a-4f57-4a27-a083-b8df43cfb746` на `88b24e3c-00bd-425a-89e7-59b9ebe5d2d1` для 100% трафика. Deployment ID `25c672d6-e40f-4003-80a6-798e6f4d29e2`. Перед переключением проверены метаданные привязок, параметры среды и 55 ответов отдельной версии. Изменилась обработка путей главной на 13 языках. Привязки, секреты, база и домены не менялись, миграции не запускались.
+- После публикации 55 проверок [основного сайта](https://humanexperiment.world/) и 55 проверок Preview вернули HTTP 200 и совпали с ожидаемым содержимым с учётом переносов строк. На production нет noindex, на Preview он сохранён. Для всех 13 языков проверены серверные lang, title, description, H1, текст, self-canonical, взаимные hreflang и x-default. [Sitemap](https://humanexperiment.world/sitemap.xml) содержит 21 адрес.
+- В Chrome через локальный фильтр публичных ресурсов production на 13 языках видны обе ссылки выбора роли. Проверены переходы к обоим опросам, ?lang=, /share/, UTM и якоря. API, отправка форм и внешние скрипты заблокированы при проверке. Реальную отправку и Turnstile не проверяли.
+- Блокеров публикации нет. Следующий шаг — проверить в Search Console обработку карты и индексацию языковых страниц после обхода Google. Запросы индексации и отправка Sitemap не выполнялись, для них требуется отдельное согласование.
+
 ## Международное SEO главной страницы проверено в Preview (2026-12-25)
 
 - Коммит кода `7cd0d981b6bdc90c3fa98ce075fb87f190086060` в ветке `experiment/hypothetical-preferences-prototype`. [GitHub Actions 51823685366](https://github.com/rovoleg/The-human-experiment/actions/runs/51823685366) успешно опубликовал [версию 2b99b839](https://2b99b839-the-human-experiment.cejbulovje.workers.dev/) в [Preview](https://experiment-hypothetical-preferences-protot-the-human-experiment.cejbulovje.workers.dev/). Локально и в workflow прошли 173 из 173 тестов, проверка `git diff --check` прошла.
