@@ -1,5 +1,13 @@
 # THE HUMAN EXPERIMENT — PROJECT STATUS
 
+## Международное SEO главной страницы проверено в Preview (2026-12-25)
+
+- Коммит кода `7cd0d981b6bdc90c3fa98ce075fb87f190086060` в ветке `experiment/hypothetical-preferences-prototype`. [GitHub Actions 51823685366](https://github.com/rovoleg/The-human-experiment/actions/runs/51823685366) успешно опубликовал [версию 2b99b839](https://2b99b839-the-human-experiment.cejbulovje.workers.dev/) в [Preview](https://experiment-hypothetical-preferences-protot-the-human-experiment.cejbulovje.workers.dev/). Локально и в workflow прошли 173 из 173 тестов, проверка `git diff --check` прошла.
+- Проверены все 13 путей главной (en, ru, es, pt, zh, de, ja, fr, ar, id, hi, bn, ur). Сервер отдаёт перевод, lang, title, description и H1. У каждой версии свой canonical на humanexperiment.world и 14 взаимных ссылок hreflang с x-default на /. В Sitemap 21 URL. Все 55 проверенных ответов Preview, включая варианты ?lang=, /share/ и UTM, вернули HTTP 200 с X-Robots-Tag noindex и совпали с ожидаемым содержимым после нормализации переносов строк.
+- В Chrome через локальный фильтр публичных ресурсов Preview проверены видимость обеих ссылок на 13 языках, переходы к двум опросам, якоря и сохранение UTM при смене языка. Вызовы API и отправка форм были заблокированы. Turnstile и реальные отправки не проверялись. База данных, привязки и секреты не менялись.
+- Основной сайт не публиковался. Контрольные суммы главной и Sitemap до и после публикации Preview совпали. На Windows прежний тест порядка маршрутов чувствителен к CRLF в src/index.js, с LF он проходит. Блокеров проверки Preview нет.
+- Следующий шаг — отдельное согласование публикации на основном домене. После неё проверить языковые URL, отсутствие noindex на production и обработку Sitemap в Search Console. Коммит этой записи повторно запускает штатный workflow Preview.
+
 ## Удалён устаревший блок со страницы конфиденциальности (2026-12-05)
 
 - Из `public/privacy.html` удалён раздел «Personal preferences preview»; из `public/privacy.js` удалены его заголовки и описания на всех 13 языках. Поведение формы, API и база данных не менялись.
