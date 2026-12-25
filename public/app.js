@@ -929,6 +929,11 @@ for (const language of Object.values(translations)) {
     if (!language[key]) language[key] = translations.en[key];
   }
 }
+export { translations };
+
+if (typeof document !== 'undefined') startSurvey();
+
+function startSurvey() {
 let turnstileToken = '';
 window.onTurnstileSuccess = token => { turnstileToken = token; };
 window.onTurnstileExpired = () => { turnstileToken = ''; };
@@ -1077,7 +1082,18 @@ async function shareExperiment() {
   }
 }
 [postSubmitShare, footerShare].forEach(button => button?.addEventListener('click', shareExperiment));
-languageSelect.addEventListener('change', () => renderLanguage(languageSelect.value));
+languageSelect.addEventListener('change', () => {
+  renderLanguage(languageSelect.value);
+  const url = new URL(window.location.href);
+  const hasLanguagePath = /^\/(?:share\/)?[a-z]{2}\/?$/.test(url.pathname);
+  if (hasLanguagePath || url.searchParams.has('lang')) {
+    if (hasLanguagePath) url.pathname = '/' + activeLanguage + '/';
+    if (url.searchParams.has('lang')) url.searchParams.set('lang', activeLanguage);
+    history.replaceState(history.state, '', url);
+    const canonical = document.querySelector('link[rel="canonical"]');
+    if (canonical) canonical.href = new URL('/' + activeLanguage + '/', canonical.href).href;
+  }
+});
 function syncFeedbackEmailField() {
   const enabled = Boolean(feedbackOptIn?.checked);
   if (feedbackEmailField) feedbackEmailField.hidden = !enabled;
@@ -1090,7 +1106,7 @@ let savedLanguage='';
 try { savedLanguage=localStorage.getItem('human-experiment-language') || ''; } catch {}
 const explicitLanguage = new URLSearchParams(window.location.search).get('lang')?.toLowerCase().split('-')[0];
 if (translations[explicitLanguage]) savedLanguage = explicitLanguage;
-const shareLanguage = window.location.pathname.match(/^\/share\/(en|ru|es|pt|fr|de|zh|ja|ar|hi|id|bn|ur)\/?$/)?.[1];
+const shareLanguage = window.location.pathname.match(/^\/(?:share\/)?(en|ru|es|pt|fr|de|zh|ja|ar|hi|id|bn|ur)\/?$/)?.[1];
 if (shareLanguage && !translations[explicitLanguage]) savedLanguage = shareLanguage;
 if (!translations[savedLanguage]) {
   const browserLanguages = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en']);
@@ -1140,3 +1156,4 @@ form.addEventListener('submit',async event=>{
   }catch(error){if(error.message==='already_submitted'){turnstileToken='';if(window.turnstile)window.turnstile.reset();return;}status.textContent=error instanceof TypeError?t.network:t.failure;status.className='form-status error';turnstileToken='';if(window.turnstile)window.turnstile.reset();}
   finally{submitButton.disabled=turnstileWidget.dataset.sitekey.includes('REPLACE_WITH');submitButton.textContent=t.submit;}
 });
+}

@@ -1,6 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://humanexperiment.world/</loc></url>
+  <url><loc>https://humanexperiment.world/en/</loc></url>
+  <url><loc>https://humanexperiment.world/ru/</loc></url>
+  <url><loc>https://humanexperiment.world/es/</loc></url>
+  <url><loc>https://humanexperiment.world/pt/</loc></url>
+  <url><loc>https://humanexperiment.world/zh/</loc></url>
+  <url><loc>https://humanexperiment.world/de/</loc></url>
+  <url><loc>https://humanexperiment.world/ja/</loc></url>
+  <url><loc>https://humanexperiment.world/fr/</loc></url>
+  <url><loc>https://humanexperiment.world/ar/</loc></url>
+  <url><loc>https://humanexperiment.world/id/</loc></url>
+  <url><loc>https://humanexperiment.world/hi/</loc></url>
+  <url><loc>https://humanexperiment.world/bn/</loc></url>
+  <url><loc>https://humanexperiment.world/ur/</loc></url>
   <url><loc>https://humanexperiment.world/goal</loc></url>
   <url><loc>https://humanexperiment.world/methodology</loc></url>
   <url><loc>https://humanexperiment.world/privacy</loc></url>

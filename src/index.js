@@ -1,3 +1,4 @@
+import { translations } from '../public/app.js';
 import {answerExportReady,answerReleaseParts,exportParticipantAnswers} from './public-answer-exports.js';
 import {releaseState,aggregateCounts,listReleases,exportAggregate} from './milestone-releases.js';
 import {writtenEligibility,writtenReleaseState} from './written-answer-releases.js';
@@ -580,21 +581,66 @@ const shareHeadlines = {
   ar: 'لديك سلطة كاملة على شخص آخر. أين تضع الحدود؟',
 };
 
+function assetHeaders(response) {
+  const headers=new Headers(response.headers);
+  headers.set('x-content-type-options','nosniff');
+  headers.set('x-frame-options','DENY');
+  headers.set('referrer-policy','strict-origin-when-cross-origin');
+  headers.set('permissions-policy','camera=(), microphone=(), geolocation=()');
+  headers.set('content-security-policy', "frame-ancestors 'none'");
+  return headers;
+}
+
+const site = 'https://humanexperiment.world';
+const homeLanguages = Object.keys(translations);
+const alternates = [...homeLanguages, 'x-default'].map(code =>
+  `<link rel="alternate" hreflang="${code}" href="${site}/${code === 'x-default' ? '' : code + '/'}">`
+).join('\n  ');
+
+function escapeHtml(value) {
+  return value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
+}
+
+// Only substitute text and placeholders marked by the same keys as renderLanguage.
+function localizedHome(template, language, canonical, metadata) {
+  const copy = translations[language];
+  const rtl = ['ar', 'ur'].includes(language);
+  const links = [...template.matchAll(/<option value="([a-z]{2})"[^>]*>([^<]+)<\/option>/g)]
+    .filter(([,code]) => homeLanguages.includes(code))
+    .map(([,code,label]) => `<a lang="${code}" href="/${code}/">${label}</a>`).join(' · ');
+  return template
+    .replace(/<!-- social-preview-start -->[\s\S]*?<!-- social-preview-end -->/, () => metadata)
+    .replace('</head>', () => `  <link rel="canonical" href="${canonical}">\n  ${alternates}\n</head>`)
+    .replace(/<html\b[^>]*>/i, `<html lang="${language}" dir="${rtl ? 'rtl' : 'ltr'}">`)
+    .replace('<body>', () => `<body${rtl ? ' class="rtl-language"' : ''}><noscript><nav>${links}</nav></noscript>`)
+    .replace('<title>THE HUMAN EXPERIMENT</title>', () => `<title>THE HUMAN EXPERIMENT — ${escapeHtml(copy.eyebrow)}</title>`)
+    .replace(/<meta name="description" content="[^"]*">/, () => `<meta name="description" content="${escapeHtml(copy.intro1)}">`)
+    .replace(`<option value="${language}"`, `<option value="${language}" selected`)
+    .replace(/(<([a-z0-9]+)\b[^>]* data-i18n="([^"]+)"[^>]*>)[\s\S]*?(<\/\2>)/gi,
+      (original, open, tag, key, close) => typeof copy[key] === 'string' ? open + escapeHtml(copy[key]) + close : original)
+    .replace(/(data-i18n-placeholder="([^"]+)" placeholder=")[^"]*"/g,
+      (original, open, key) => copy[key] ? open + escapeHtml(copy[key]) + '"' : original);
+}
+
 export default {
   async fetch(request,env){
     const url=new URL(request.url);
-    const shareMatch = url.pathname.match(/^\/share\/(en|ru|es|pt|fr|de|zh|ja|ar|hi|id|bn|ur)$/);
-    if (shareMatch && (request.method === 'GET' || request.method === 'HEAD')) {
-      const language = shareMatch[1];
+    const home = url.pathname.match(/^\/(share\/)?([a-z]{2})\/?$/);
+    if ((url.pathname === '/' || (home && homeLanguages.includes(home[2]))) &&
+        (request.method === 'GET' || request.method === 'HEAD')) {
+      const query = url.searchParams.get('lang')?.toLowerCase().split('-')[0];
+      const locale = homeLanguages.includes(query) ? query : home?.[2];
+      const language = locale || 'en';
+      const canonical = locale ? site + '/' + locale + '/' : site + '/';
       const homepageUrl = new URL('/', url.origin);
       const response = await env.ASSETS.fetch(new Request(homepageUrl, {method: 'GET'}));
       if (!response.ok) return response;
       const title = shareHeadlines[language];
       const image = new URL(['hi','id','bn','ur'].includes(language) ? '/logo-human-crowd.png' : `/share-images/${language}.png`, url.origin).href;
       const imageDimensions = ['hi','id','bn','ur'].includes(language) ? '' : '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">';
-      const metadata = `<meta property="og:type" content="website"><meta property="og:title" content="${title}"><meta property="og:description" content="THE HUMAN EXPERIMENT"><meta property="og:url" content="${url.origin}${url.pathname}"><meta property="og:image" content="${image}">${imageDimensions}<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${title}"><meta name="twitter:description" content="THE HUMAN EXPERIMENT"><meta name="twitter:image" content="${image}"><link rel="canonical" href="${homepageUrl.href}">`;
-      const html = (await response.text()).replace(/<!-- social-preview-start -->[\s\S]*?<!-- social-preview-end -->/, metadata).replace(/<html\b[^>]*>/i, `<html lang="${language}" dir="${['ar','ur'].includes(language)?'rtl':'ltr'}">`);
-      const headers = new Headers(response.headers);
+      const metadata = `<meta property="og:type" content="website"><meta property="og:title" content="${title}"><meta property="og:description" content="THE HUMAN EXPERIMENT"><meta property="og:url" content="${home?.[1] ? url.origin + url.pathname : canonical}"><meta property="og:image" content="${image}">${imageDimensions}<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${title}"><meta name="twitter:description" content="THE HUMAN EXPERIMENT"><meta name="twitter:image" content="${image}">`;
+      const html = localizedHome(await response.text(), language, canonical, metadata);
+      const headers = assetHeaders(response);
       headers.delete('content-length');
       headers.delete('etag');
       return new Response(request.method === 'HEAD' ? null : html, {status: response.status, headers});
@@ -623,12 +669,7 @@ export default {
     }
     if(url.pathname.startsWith('/api/'))return json({error:'not_found'},404);
     const assetResponse=await env.ASSETS.fetch(request);
-    const headers=new Headers(assetResponse.headers);
-    headers.set('x-content-type-options','nosniff');
-    headers.set('x-frame-options','DENY');
-    headers.set('referrer-policy','strict-origin-when-cross-origin');
-    headers.set('permissions-policy','camera=(), microphone=(), geolocation=()');
-    headers.set('content-security-policy', "frame-ancestors 'none'");
+    const headers = assetHeaders(assetResponse);
     return new Response(assetResponse.body,{status:assetResponse.status,statusText:assetResponse.statusText,headers});
   }
 };
